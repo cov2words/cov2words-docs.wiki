@@ -36,7 +36,10 @@ UseCases
 -- Fragebogen löschen
 
 - User
--- einloggen / registrtieren
+Der Nutzer hat die Rolle den späteren Gesprächsablauf zu definieren. Hierfür kann er Fragen  erstellen, Textpassagen hinterlegen und die Auswertungenschablone erstellen.  Wie er dies genau macht klär der folgende Abschnitt. 
+
+-- einloggen / registrieren
+
 -- Fragebogen erstellen
 --- Welcomenachricht ausformulieren
 --- Verabschiedenachricht ausformulieren
