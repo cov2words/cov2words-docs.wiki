@@ -1,2 +1,3 @@
-** Cov2Words **  
+**Cov2words**
+
 [Landingpage](https://www.cov2words.com)
