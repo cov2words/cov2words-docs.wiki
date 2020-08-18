@@ -36,10 +36,17 @@ UseCases
 -- Fragebogen löschen
 
 - User
-Der Nutzer hat die Rolle den späteren Gesprächsablauf zu definieren. Hierfür kann er Fragen  erstellen, Textpassagen hinterlegen und die Auswertungenschablone erstellen.  Wie er dies genau macht klär der folgende Abschnitt. 
+
+Der Nutzer hat die Rolle den späteren Gesprächsablauf zu definieren. Hierfür kann er Fragen  erstellen, Textpassagen hinterlegen und die Auswertungenschablone erstellen. Wie er dies genau macht klärt der folgende Abschnitt. 
 
 -- einloggen / registrieren
 
+--- registrieren
+Falls der Nutzer noch keine Konto-Daten hat, kann er sich über die Signup-Option ein neues Konto erstellen. Dazu gibt er einfach eine Email an und ein Kennwort, welches mindestens 6 Stellen hat. Eine Verifikation der Emailadresse findet nicht statt. 
+--- einloggen 
+Wenn der Nutzer bereits ein Konto besitzt kann er sich einfach mit seiner Email-Adresse und seinen Kennwort einloggen. 
+--- Passwort vergessen  / ändern 
+Hat der Nutzer sein Kennwot vergessen oder möchte er dieses ändern, so muss er sich vertrauenvoll an den Adminstrator wenden 
 -- Fragebogen erstellen
 --- Welcomenachricht ausformulieren
 --- Verabschiedenachricht ausformulieren
