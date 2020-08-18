@@ -48,7 +48,10 @@ Wenn der Nutzer bereits ein Konto besitzt kann er sich einfach mit seiner Email-
 --- Passwort vergessen  / ändern 
 Hat der Nutzer sein Kennwot vergessen oder möchte er dieses ändern, so muss er sich vertrauenvoll an den Adminstrator wenden 
 -- Fragebogen erstellen
+Der Fragebogen stellt den späteren Gesprächsablauf da. Hier erstellt der Nutzer den Leitfaden mit Fragen, die der Anrufer erhält. 
 --- Welcomenachricht ausformulieren
+In der Wilkommensnachricht wird definiert, wie der spätere Anrufer in das Gespräche eingeführt wird. Hierzu muss der Nutzer das Feld Welcome Message befüllen mit einem beliebigen Text in deutscher Sprache.
+Dieser Text wird dann später automatisiert dem Hörer vorgelesen. Es ist deshalb wichtig, hier dem Anrufer eine deutliche Erklärung zu lieferen,  was das Ziel der Befragung ist um ihn zu verunsichern. 
 --- Verabschiedenachricht ausformulieren
 --- Frage hinzufügen
 --- Fragestellung ändern
