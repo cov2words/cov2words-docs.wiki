@@ -76,11 +76,15 @@ Wenn der Nutzer einen Fehler gemacht hat, kann er die letzte Aktion rückgängig
 -- Fragebogen speichern
 Der Fragebogen wird gespeichert über einen Druck auf die Diskette in der Kopfzeile. Eine automatische Speicherung findet nicht statt, deshalb ist es dringend zu empfehlen möglichst häufig zu speichern.  
 -- Fragebogen auswählen
-
+Um einen Fragebogen zu wechseln, kann der Nutzer in der Kopfzeile das Drop-Down-Menü "Selecting existing Questionnaire" verwenden
 -- Fragebogen importieren  (fehlt noch)
 -- Auswertung erstellen 
+Die Auswertung bietet die Möglichkeit dem Anrufer bestimmte Sätze mitzuteilen basierend auf seinen Antworten. Um die Auswertung des Fragebogens zu beginnen, klickt der Nutzer auf die Glühbirne und wird um einen Statement-Namen gebeten.    
 --- Statement anlegen
+Das Statement ist der Name des Auswertungslogikteils. Da komplette Statement kann am Ende den Status Wahr oder Falsch einnehmen. Auf Basis dieses Statuses wird dem Anrufer, eine Information mitgeteilt. Es hilft hier einen beschreibenden Namen zu setzen, um leichter die Übersicht zu behalten. Anschließend klickt der Nutzer auf den "Add"-Knopf um das Statement zu kreieren. 
 --- Bedingung anlegen
+Eine Bedingung ist wie ein kleines Substatement. Sie kann auch Wahr oder Falsch sein, allerdings ist es auch möglich mehrer Bedingung zu verknüpfen. 
+
 --- Bedingung Löschen
 --- Wenn/Dann Fall festlegen
 --- Verkettung anderer Bedingungen durch UND/ODER 
