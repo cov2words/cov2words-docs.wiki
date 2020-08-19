@@ -56,17 +56,17 @@ Dieser Text wird dann später automatisiert dem Hörer vorgelesen. Es ist deshal
 In der Verabschiedung sollte das grundsätzliche weitere Vorgehen beschrieben werden. Wichtig: die Auswertung der Fragen spielt bei der Verabschiedungsnachricht keine Rolle. Es empfiehlt sich auf jeden Falls zu erklären, wofür das bereitgestellte Wortpaar zu nutzen ist. 
 --- Frage hinzufügen
 Um den Fragebogen zu befüllen wird eine einzelne Frage immer über das +-Symbol hinzugefügt. 
-Als erste vergibt der Nutzer eine ID, praktisch einen Namen die der Frage zuzuordnen ist. Diese können frei gewählt werden und werden später in der Auswertung zugehörig zur Antwort angezeigt. 
+Als erste vergibt der Nutzer eine ID, praktisch einen Namen die der Frage zuzuordnen ist. Diese können frei gewählt werden und werden später in der Auswertung zugehörig zur Antwort angezeigt.
+--- Fragetext definieren 
 Der Questiontext beschreibt, die Frage die dem Anrufer vorgelesen wird. Hier hilft es klar und einfach zu formulieren. 
 --- Fragetyp vergeben (Text/Zahl)
 Beim Questiontyp vergibt der Nutzer die Art der Antwort. Radio beschreibt eine Frage mit mehreren Auswahlmöglichkeiten die der Anrufer mit Tastendruck auswählen kann. Mit der Date-Kategorie kann der Anrufer direkt Nummern über das Tastenfeld eingeben, um sie weiterzugeben. 
-
-
---- Fragestellung ändern
---- Fragetyp vergeben (Text/Zahl)
---- Antwortmöglichkeit hinzufügen (bei text)
+--- Antwortmöglichkeit hinzufügen (bei Radio)
+Über das + Feld lassen sich einzelne Antwortmöglichkeiten hinzufügen. Diese werden dem späten Anrufer auch vorgelesen. Die maximale Anzahl von Antwortmöglichkeiten hier ist 9. 
 --- Antwortmöglichkeit löschen
+Die einzelnen Antwortmöglichkeiten lassen sich löschen, in dem der Nutzer auf den Mülleimer rechts neben der Antwortmöglichkeit klickt. 
 --- Fragenreihenfolge ändern
+Die Fragereihenfolge lassen sich entweder über die Pfeile, bei der jeweiligen Frage neu sortieren. 
 --- Undo Historie
 --- Fragenreihenfolge aufzweigen (fork)
 --- Frage Löschen
