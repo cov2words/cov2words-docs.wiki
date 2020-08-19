@@ -66,12 +66,17 @@ Beim Questiontyp vergibt der Nutzer die Art der Antwort. Radio beschreibt eine F
 --- Antwortmöglichkeit löschen
 Die einzelnen Antwortmöglichkeiten lassen sich löschen, in dem der Nutzer auf den Mülleimer rechts neben der Antwortmöglichkeit klickt. 
 --- Fragenreihenfolge ändern
-Die Fragereihenfolge lassen sich entweder über die Pfeile, bei der jeweiligen Frage neu sortieren. 
---- Undo Historie
+Die Fragereihenfolge lassen sich auf zwei verschiedenen Wegen ändern. In jeder Frage werden Sortier-Pfeile angezeigt, mit Hilfe dieser Pfeile kann der Nutzer die Frage in der Reihenfolge nach oben oder nach unten verschieben. Außerdem gibt es auf der rechten Seite eine Übersicht über alle bisher erstellten Fragen. Dort kann der Nutzer die Fragen mit Drag and Drop neu sortieren. 
 --- Fragenreihenfolge aufzweigen (fork)
+Wenn der Nutzer eine Frage aufzweigen wollen. Um beispielsweise bei einer Antwortmöglichkeit tiefer ins Detail zu gehen, so kann er dies tun in dem er den Fork Schieberegler betätigt. Darauf hin öffmet sich ein Menü, in dem der Nutzer auswählen kann, welche Frage nachfolgend sein soll, er muss nun für jede Antwortmöglichkeit eine Zielfrage definieren. Der Fragebogen läuft nach der geforkten Frage normal der Reihenfolge nach weiter. 
 --- Frage Löschen
--- Fragebogen auswählen
+Um eine Frage zu löschen kann der Nutzer einfach neben den Sortierpfeilen auf den Mülleimer drücken. Dann verschwindet die Frage
+--- Undo / Redo Historie
+Wenn der Nutzer einen Fehler gemacht hat, kann er die letzte Aktion rückgängig machen, in dem er in der Kopfzeile auf den Pfeil nach Links klickt. Möchte er die Änderung doch behalten, so klickt der Nutzer auf den Pfeil nach rechts. Dies ist ein nützliches Tool um einen bestimmten Stand des Fragenbogens wieder herzustellen. 
 -- Fragebogen speichern
+Der Fragebogen wird gespeichert über einen Druck auf die Diskette in der Kopfzeile. Eine automatische Speicherung findet nicht statt, deshalb ist es dringend zu empfehlen möglichst häufig zu speichern.  
+-- Fragebogen auswählen
+
 -- Fragebogen importieren  (fehlt noch)
 -- Auswertung erstellen 
 --- Statement anlegen
@@ -83,6 +88,7 @@ Die Fragereihenfolge lassen sich entweder über die Pfeile, bei der jeweiligen F
 --- Statementbedingungen überprüfen
 --- Statement Speichern
 -- Fragebogen exportieren 
+
 
 outlook
 - Fragebogen export zu OnlineSurveys oder Chatbots
