@@ -81,16 +81,20 @@ Um einen Fragebogen zu wechseln, kann der Nutzer in der Kopfzeile das Drop-Down-
 -- Auswertung erstellen 
 Die Auswertung bietet die Möglichkeit dem Anrufer bestimmte Sätze mitzuteilen basierend auf seinen Antworten. Um die Auswertung des Fragebogens zu beginnen, klickt der Nutzer auf die Glühbirne und wird um einen Statement-Namen gebeten.    
 --- Statement anlegen
-Das Statement ist der Name des Auswertungslogikteils. Da komplette Statement kann am Ende den Status Wahr oder Falsch einnehmen. Auf Basis dieses Statuses wird dem Anrufer, eine Information mitgeteilt. Es hilft hier einen beschreibenden Namen zu setzen, um leichter die Übersicht zu behalten. Anschließend klickt der Nutzer auf den "Add"-Knopf um das Statement zu kreieren. Anschließen sollte unter "change True Text" eine Ausgabe eingegeben werden die eintritt, falls das gesamt Statement wahr ist und unter "change false text" eine Ausgabe eingeben werden, die dann eintritt falls das Statement falsch ist. Wenn kein Text eingegeben wird, wird dem Anrufer nichts vorgelesen
+Das Statement ist der Name des Auswertungslogikteils. Da komplette Statement kann am Ende den Status Wahr oder Falsch einnehmen. Auf Basis dieses Statuses wird dem Anrufer, eine Information mitgeteilt. Es hilft hier einen beschreibenden Namen zu setzen, um leichter die Übersicht zu behalten. Anschließend klickt der Nutzer auf den "Add"-Knopf um das Statement zu kreieren.
+--- Statement formulieren
+Anschließen sollte unter "change True Text" eine Ausgabe eingegeben werden die eintritt, falls das gesamt Statement wahr ist und unter "change false text" eine Ausgabe eingeben werden, die dann eintritt falls das Statement falsch ist. Wenn kein Text eingegeben wird, wird dem Anrufer nichts vorgelesen
 --- Bedingung anlegen
 Eine Bedingung ist wie ein kleines Sub-Statement. Sie kann auch Wahr oder Falsch sein, allerdings ist es auch möglich mehrer Bedingung mit Operatoren zu verknüpfen. Beim Hinzufügen der Bedingung wird der Nutzer gebeten, einen beschreibenden Namen zu vergeben 
 --- Bedingung / Statement Löschen
 Eine Bedingung sowie auch ein ganzes Statement kann gelöscht werden in dem man auf den Mülleimer klickt. 
 --- Wenn/Dann Fall festlegen
-Um eine Bedingung zu kreeiren, müssen Wenn / Dann Fälle vergeben werden. 
+Um eine Bedingung zu kreeiren, müssen Wenn Dann Fälle vergeben werden. Unter Questions wählt der Nutzer eine Frage aus auf die er referenzieren möchte. Anschließend wählt er ein logischen Operator wie z.B. gleich, größer gleich, ungleich, kleiner gleich. Dennach wird eine Antwortmöglichkeit ausgewählt auf die die Frage verweist. 
+Bei einer Radio-Frage sieht eine Wenn dann Fall so aus: Frage 1  == Antwortmöglichkeit a. Wenn der Anrufer nun a) bei Frage 1 auswählt wird der Statement True Text ausgegeben und bei einer anderen Auswahl wird der Statement False Text ausgegeben
 --- Verkettung anderer Bedingungen durch UND/ODER 
---- Statement formulieren
+Innerhalb eines Statements können mehrere Bedingungen miteinander verknüpft werden. Hierzu gibt es die logischen und und logischen oder Operatoren. Fügt man innerhalb eines einzelnen Statement eine 2. Condition hinzu, so entsteht zwischen den beiden Conditions automatisch ein freies Feld welches befüllt werden muss 
 --- Statementbedingungen überprüfen
+Um zu überprüfen, ob man alles logisch ausgefüllt würde, hat man die Möglichkeit ein Probedurchlauf zu machen, dazu gibt man oben b
 --- Statement Speichern
 -- Fragebogen exportieren 
 
