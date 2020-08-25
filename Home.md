@@ -9,13 +9,13 @@
 1. <a href="#webapp">Aufspielen Clinic Webapp</a>
 1. <a href="#User">Anwendungsfälle</a>
 1. <a href="#Admin">Administrator</a>
-1. <a href="#CommandGroup">Command Group</a>
-1. <a href="#CommandThreadPool">Command Thread-Pool</a>
-1. <a href="#Caching">Request Cache</a>
-1. <a href="#Collapsing">Request Collapsing</a>
-1. <a href="#RequestContextSetup">Request Context Setup</a>
-1. <a href="#Common-Patterns">Common Patterns:</a>
-  1. <a href="#Common-Patterns-FailFast">Fail Fast</a>
+1. <a href="#Nutzer">Nutzer</a>
+1. <a href="#Fragebogen">Fragebogen erstellen</a>
+1. <a href="#Import">Fragebogen importieren</a>
+1. <a href="#Auswertung">Auswertung erstellen</a>
+1. <a href="#Eval">Auswertung evaluieren</a>
+1. <a href="#Export">Fragebogen exportieren</a>
+  1. <a href="#Lookout">Ausblick</a>
   1. <a href="#Common-Patterns-FailSilent">Fail Silent</a>
   1. <a href="#Common-Patterns-FallbackStatic">Fallback: Static</a>
   1. <a href="#Common-Patterns-FallbackStubbed">Fallback: Stubbed</a>
@@ -92,18 +92,22 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
 ### Fragebogen löschen
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-# Nutzer
+<a name='Nutzer'/>
 
-Der Nutzer hat die Rolle den späteren Gesprächsablauf zu definieren. Hierfür kann er Fragen  erstellen, Textpassagen hinterlegen und die Auswertungenschablone erstellen. Wie er dies genau macht klärt der folgende Abschnitt. 
+## Nutzer
 
-## Nutzer einloggen / registrieren
+Der Nutzer hat die Rolle den späteren Gesprächsablauf zu definieren. Hierfür kann er Fragen  kreieren, Textpassagen hinterlegen und die Auswertungsschablone erstellen. Wie er dies genau macht klärt der folgende Abschnitt. 
+
+### Nutzer einloggen / registrieren
 
 ### Nutzer Registrieren
 Falls der Nutzer noch keine Konto-Daten hat, kann er sich über die Signup-Option ein neues Konto erstellen. Dazu gibt er einfach eine Email an und ein Kennwort, welches mindestens 6 Stellen hat. Eine Verifikation der Emailadresse findet nicht statt. 
 ### Nutzer einloggen 
 Wenn der Nutzer bereits ein Konto besitzt kann er sich einfach mit seiner Email-Adresse und seinen Kennwort einloggen. 
 ### Passwort vergessen  / ändern 
-Hat der Nutzer sein Kennwot vergessen oder möchte er dieses ändern, so muss er sich vertrauensvoll an den Adminstrator wenden 
+Hat der Nutzer sein Kennwot vergessen oder möchte er dieses ändern, so muss er sich vertrauensvoll an den Adminstrator wenden.
+<a name='Fragebogen'/>
+ 
 ## Fragebogen erstellen
 Der Fragebogen stellt den späteren Gesprächsablauf da. Hier erstellt der Nutzer den Leitfaden mit Fragen, die der Anrufer erhält. Dies tut er in dem er in der Kopfzeile "Create New" auswählt und einen geeignete Namen vergibt. 
 ### Wilkommensnachricht  ausformulieren
@@ -130,11 +134,15 @@ Wenn der Nutzer eine Frage aufzweigen wollen. Um beispielsweise bei einer Antwor
 Um eine Frage zu löschen kann der Nutzer einfach neben den Sortierpfeilen auf den Mülleimer drücken. Dann verschwindet die Frage
 ### Undo / Redo Historie
 Wenn der Nutzer einen Fehler gemacht hat, kann er die letzte Aktion rückgängig machen, in dem er in der Kopfzeile auf den Pfeil nach Links klickt. Möchte er die Änderung doch behalten, so klickt der Nutzer auf den Pfeil nach rechts. Dies ist ein nützliches Tool um einen bestimmten Stand des Fragebogens wieder herzustellen. 
-## Fragebogen speichern
+### Fragebogen speichern
 Der Fragebogen wird gespeichert über einen Druck auf die Diskette in der Kopfzeile. Eine automatische Speicherung findet nicht statt, deshalb ist es dringend zu empfehlen möglichst häufig zu speichern.  
-## Fragebogen auswählen
+### Fragebogen auswählen
 Um einen Fragebogen zu wechseln, kann der Nutzer in der Kopfzeile das Drop-Down-Menü "Selecting existing Questionnaire" verwenden
+<a name='Import'/>
+
 ## Fragebogen importieren  (fehlt noch)
+<a name='Auswertung'/>
+
 ## Auswertung erstellen 
 Die Auswertung bietet die Möglichkeit dem Anrufer bestimmte Sätze mitzuteilen basierend auf seinen Antworten. Um die Auswertung des Fragebogens zu beginnen, klickt der Nutzer auf die Glühbirne und wird um einen Statement-Namen gebeten.    
 ### Statement anlegen
@@ -150,12 +158,17 @@ Um eine Bedingung zu kreieren, müssen Wenn Dann Fälle vergeben werden. Unter Q
 Bei einer Radio-Frage sieht eine Wenn dann Fall so aus: Frage 1  == Antwortmöglichkeit a. Wenn der Anrufer nun a) bei Frage 1 auswählt wird der Statement True Text ausgegeben und bei einer anderen Auswahl wird der Statement False Text ausgegeben
 ### Verkettung anderer Bedingungen durch UND/ODER 
 Innerhalb eines Statements können mehrere Bedingungen miteinander verknüpft werden. Hierzu gibt es die logischen und und logischen oder Operatoren. Fügt man innerhalb eines einzelnen Statement eine 2. Condition hinzu, so entsteht zwischen den beiden Conditions automatisch ein freies Feld welches befüllt werden muss 
-### Statementbedingungen überprüfen
+<a name='Eval'/>
+
+## Statementbedingungen überprüfen
 Um zu überprüfen, ob man alles logisch ausgefüllt würde, hat man die Möglichkeit ein Prozessdurchlauf in dem Statement-Generator zu machen, hierzu drückt der Nutzer oben auf die Augen Option und gibt die jeweilige Antwortmöglichkeiten für jede Frage ein. Anschließend drückt er auf Eval und bekommt die Antwort die auch der Anrufer bekommen würde. Dieses Werkzeug, soll helfen zu überprüfen, ob die Statements richtig ausgefüllt wurden. 
 ### Statement Speichern
 Um ein
+<a name='Export'/>
+
 ## Fragebogen exportieren 
 
+<a name='Lookout'/>
 
 # Blick in die Zukunft
 Es gibt noch vielerlei Dinge, die wir gerne umsetzen würden zu denen uns nur leider die Zeit fehlt. Zu ein zwei dieser Sachen, haben wir bereits eine Vision oder auch einen konkreteren Plan, den wir zeitlich jedoch noch nicht umsetzen konnten.
