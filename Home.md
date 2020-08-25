@@ -1,28 +1,26 @@
-```
-Information about:
+# Information about:
 - content devpost/landignpage
 
-Getting started
-- voraussetzungen 
--- aws, firebase
---- aws IAM roles, Amazon Connect, Amazon Lambda 
+# Getting started
+## voraussetzungen 
+### aws, firebase
+### aws IAM roles, Amazon Connect, Amazon Lambda 
 
-- Amazon Connect Instanz einrichten
--- Telefonnummer request
--- Contactflows import 
+## Amazon Connect Instanz einrichten
+### Telefonnummer request
+### Contactflows import 
 
-- Amazon Lambda
--- funktion anlegen und import aus template
+## Amazon Lambda
+### funktion anlegen und import aus template
 
-- Firebase
--- Projekt anlegen
---- Authentication E-Mail-Adresse/Passwort anlegen
----- potentiellen Editor anlegen entweder direkt in firebase console oder über webapp signup
---- Database anlegen/ regeln konfigurtieren
+# Firebase
+## Projekt anlegen
+### Authentication E-Mail-Adresse/Passwort anlegen
+#### potentiellen Editor anlegen entweder direkt in firebase console oder über webapp signup
+#### Database anlegen/ regeln konfigurtieren
 
-- Hosting Clinic WebApp
--- npm build (amplify der firebase hosting)
-
+## Hosting Clinic WebApp
+##
 
 UseCases
 - Administrator
