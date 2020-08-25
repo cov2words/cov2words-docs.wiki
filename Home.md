@@ -128,7 +128,7 @@ Vielen Dank gilt weiterhin den Organisatoren der Hackathons WirvsVirus, VsVirus,
 ## Regierungen
 Desweiteren möchten wir uns bei der Bundesregierung speziell dem Bundeskanzleramt bedanken für die Durchführung des Hackathons und des Solution Enablers. Außerdem gilt unsere Dank dem Bundesministerium für Bildung und Forschung sowie dem Prototypefund für die finanzielle Unterstützung unseres Vorhabens. Ebenfalls bedanken möchten wir uns bei der Schweizer Regierung für Ihre fachliche und monitäre Unterstützung des Vorhabens, sowie bei der amerikanischen Regierung und des Department of Health & Human Services für die Unterstützung. 
 ## privater Dank
-Vielen Dank an alle Freunde / Verlobte / Bekannte, die unsere Gefühlsspektren die von fassungsloser Enttäuschung bis hin zu ungerechtfertigter Angeberei reichten täglich Ertragen mussten. 
+Vielen Dank geht auch an alle Freunde, Verlobte, Bekannte und Familienmitglieder, die unsere Gefühlsspektren die von fassungsloser Enttäuschung bis hin zu ungerechtfertigter Angeberei reichten, ertragen mussten. 
 #FAQ
 ## Seid ihr Behinert?!!?
 ###ja
