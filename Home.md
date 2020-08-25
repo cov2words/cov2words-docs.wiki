@@ -2,7 +2,7 @@
 - content devpost/landignpage
 ## Tabelle
 1. <a href="#Start">Der Start</a>
-1. <a href="#Synchronous-Execution">Synchronous Execution</a>
+2. <a href="#Voraussetzung">Vorausetzungen</a>
 1. <a href="#Asynchronous-Execution">Asynchronous Execution</a>
 1. <a href="#Reactive-Execution">Reactive Execution</a>
 1. <a href="#Reactive-Commands">Reactive Commands</a>
@@ -24,9 +24,13 @@
   1. <a href="#Common-Patterns-Sempahore">Client Doesn&#8217;t Perform Network Access</a>
   1. <a href="#Common-Patterns-GetSetGet">Get-Set-Get with Request C
 <a name='Start'/>
+
 # Der Start
+
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-## voraussetzungen 
+<a name='Voraussetzung'/>
+
+## Voraussetzungen 
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
 ### aws, firebase
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
