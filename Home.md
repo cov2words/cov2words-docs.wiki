@@ -62,10 +62,10 @@ Falls der Nutzer noch keine Konto-Daten hat, kann er sich über die Signup-Optio
 ### Nutzer einloggen 
 Wenn der Nutzer bereits ein Konto besitzt kann er sich einfach mit seiner Email-Adresse und seinen Kennwort einloggen. 
 ### Passwort vergessen  / ändern 
-Hat der Nutzer sein Kennwot vergessen oder möchte er dieses ändern, so muss er sich vertrauenvoll an den Adminstrator wenden 
+Hat der Nutzer sein Kennwot vergessen oder möchte er dieses ändern, so muss er sich vertrauensvoll an den Adminstrator wenden 
 ## Fragebogen erstellen
 Der Fragebogen stellt den späteren Gesprächsablauf da. Hier erstellt der Nutzer den Leitfaden mit Fragen, die der Anrufer erhält. Dies tut er in dem er in der Kopfzeile "Create New" auswählt und einen geeignete Namen vergibt. 
-### Welcomenachricht ausformulieren
+### Wilkommensnachricht  ausformulieren
 In der Wilkommensnachricht wird definiert, wie der spätere Anrufer in das Gespräche eingeführt wird. Hierzu muss der Nutzer das Feld Welcome Message befüllen mit einem beliebigen Text in deutscher Sprache.
 Dieser Text wird dann später automatisiert dem Hörer vorgelesen. Es ist deshalb wichtig, hier dem Anrufer eine deutliche Erklärung zu lieferen,  was das Ziel der Befragung ist und wie diese durchgeführt wird. 
 ### Verabschiedenachricht ausformulieren
@@ -81,13 +81,14 @@ Beim Questiontyp vergibt der Nutzer die Art der Antwort. Radio beschreibt eine F
 Über das + Feld lassen sich einzelne Antwortmöglichkeiten hinzufügen. Diese werden dem späten Anrufer auch vorgelesen. Die maximale Anzahl von Antwortmöglichkeiten hier ist 9. 
 ### Antwortmöglichkeit löschen
 Die einzelnen Antwortmöglichkeiten lassen sich löschen, in dem der Nutzer auf den Mülleimer rechts neben der Antwortmöglichkeit klickt. 
-### Die Fragereihenfolge lassen sich auf zwei verschiedenen Wegen ändern. In jeder Frage werden Sortier-Pfeile angezeigt, mit Hilfe dieser Pfeile kann der Nutzer die Frage in der Reihenfolge nach oben oder nach unten verschieben. Außerdem gibt es auf der rechten Seite eine Übersicht über alle bisher erstellten Fragen. Dort kann der Nutzer die Fragen mit Drag and Drop neu sortieren. 
-### Fragenreihenfolge aufzweigen (fork)
-Wenn der Nutzer eine Frage aufzweigen wollen. Um beispielsweise bei einer Antwortmöglichkeit tiefer ins Detail zu gehen, so kann er dies tun in dem er den Fork Schieberegler betätigt. Darauf hin öffmet sich ein Menü, in dem der Nutzer auswählen kann, welche Frage nachfolgend sein soll, er muss nun für jede Antwortmöglichkeit eine Zielfrage definieren. Der Fragebogen läuft nach der geforkten Frage normal der Reihenfolge nach weiter. 
+### Die Fragereihenfolge ändern 
+Die Fragereihenfolge lassen sich auf zwei verschiedenen Wegen ändern. In jeder Frage werden Sortier-Pfeile angezeigt, mit Hilfe dieser Pfeile kann der Nutzer die Frage in der Reihenfolge nach oben oder nach unten verschieben. Außerdem gibt es auf der rechten Seite eine Übersicht über alle bisher erstellten Fragen. Dort kann der Nutzer die Fragen mit Drag and Drop neu sortieren. 
+### Fragenreihenfolge aufzweigen(fork)
+Wenn der Nutzer eine Frage aufzweigen wollen. Um beispielsweise bei einer Antwortmöglichkeit tiefer ins Detail zu gehen, so kann er dies tun in dem er den Fork Schieberegler betätigt. Darauf hin öffnet sich ein Menü, in dem der Nutzer auswählen kann, welche Frage nachfolgend sein soll, er muss nun für jede Antwortmöglichkeit eine Zielfrage definieren. Der Fragebogen läuft nach der geforkten Frage normal der Reihenfolge nach weiter. 
 ### Frage Löschen
 Um eine Frage zu löschen kann der Nutzer einfach neben den Sortierpfeilen auf den Mülleimer drücken. Dann verschwindet die Frage
 ### Undo / Redo Historie
-Wenn der Nutzer einen Fehler gemacht hat, kann er die letzte Aktion rückgängig machen, in dem er in der Kopfzeile auf den Pfeil nach Links klickt. Möchte er die Änderung doch behalten, so klickt der Nutzer auf den Pfeil nach rechts. Dies ist ein nützliches Tool um einen bestimmten Stand des Fragenbogens wieder herzustellen. 
+Wenn der Nutzer einen Fehler gemacht hat, kann er die letzte Aktion rückgängig machen, in dem er in der Kopfzeile auf den Pfeil nach Links klickt. Möchte er die Änderung doch behalten, so klickt der Nutzer auf den Pfeil nach rechts. Dies ist ein nützliches Tool um einen bestimmten Stand des Fragebogens wieder herzustellen. 
 ## Fragebogen speichern
 Der Fragebogen wird gespeichert über einen Druck auf die Diskette in der Kopfzeile. Eine automatische Speicherung findet nicht statt, deshalb ist es dringend zu empfehlen möglichst häufig zu speichern.  
 ## Fragebogen auswählen
@@ -96,7 +97,7 @@ Um einen Fragebogen zu wechseln, kann der Nutzer in der Kopfzeile das Drop-Down-
 ## Auswertung erstellen 
 Die Auswertung bietet die Möglichkeit dem Anrufer bestimmte Sätze mitzuteilen basierend auf seinen Antworten. Um die Auswertung des Fragebogens zu beginnen, klickt der Nutzer auf die Glühbirne und wird um einen Statement-Namen gebeten.    
 ### Statement anlegen
-Das Statement ist der Name des Auswertungslogikteils. Da komplette Statement kann am Ende den Status Wahr oder Falsch einnehmen. Auf Basis dieses Statuses wird dem Anrufer, eine Information mitgeteilt. Es hilft hier einen beschreibenden Namen zu setzen, um leichter die Übersicht zu behalten. Anschließend klickt der Nutzer auf den "Add"-Knopf um das Statement zu kreieren.
+Das Statement ist der Name des Auswertungslogik. Ein komplettes Statement kann am Ende den Status Wahr oder Falsch einnehmen. Auf Basis dieses Status wird dem Anrufer, eine Information mitgeteilt. Es hilft hier einen beschreibenden Namen zu setzen, um leichter die Übersicht zu behalten. Anschließend klickt der Nutzer auf den "Add"-Knopf um das Statement zu kreieren.
 ### Statement formulieren
 Anschließen sollte unter "change True Text" eine Ausgabe eingegeben werden die eintritt, falls das gesamt Statement wahr ist und unter "change false text" eine Ausgabe eingeben werden, die dann eintritt falls das Statement falsch ist. Wenn kein Text eingegeben wird, wird dem Anrufer nichts vorgelesen
 ### Bedingung anlegen
@@ -104,7 +105,7 @@ Eine Bedingung ist wie ein kleines Sub-Statement. Sie kann auch Wahr oder Falsch
 ### Bedingung / Statement Löschen
 Eine Bedingung sowie auch ein ganzes Statement kann gelöscht werden in dem man auf den Mülleimer klickt. 
 ### Wenn/Dann Fall festlegen
-Um eine Bedingung zu kreeiren, müssen Wenn Dann Fälle vergeben werden. Unter Questions wählt der Nutzer eine Frage aus auf die er referenzieren möchte. Anschließend wählt er ein logischen Operator wie z.B. gleich, größer gleich, ungleich, kleiner gleich. Dennach wird eine Antwortmöglichkeit ausgewählt auf die die Frage verweist. 
+Um eine Bedingung zu kreieren, müssen Wenn Dann Fälle vergeben werden. Unter Questions wählt der Nutzer eine Frage aus auf die er referenzieren möchte. Anschließend wählt er ein logischen Operator wie z.B. gleich, größer gleich, ungleich, kleiner gleich. Dennach wird eine Antwortmöglichkeit ausgewählt auf die die Frage verweist. 
 Bei einer Radio-Frage sieht eine Wenn dann Fall so aus: Frage 1  == Antwortmöglichkeit a. Wenn der Anrufer nun a) bei Frage 1 auswählt wird der Statement True Text ausgegeben und bei einer anderen Auswahl wird der Statement False Text ausgegeben
 ### Verkettung anderer Bedingungen durch UND/ODER 
 Innerhalb eines Statements können mehrere Bedingungen miteinander verknüpft werden. Hierzu gibt es die logischen und und logischen oder Operatoren. Fügt man innerhalb eines einzelnen Statement eine 2. Condition hinzu, so entsteht zwischen den beiden Conditions automatisch ein freies Feld welches befüllt werden muss 
@@ -117,7 +118,7 @@ Um ein
 
 # Blick in die Zukunft
 Es gibt noch vielerlei Dinge, die wir gerne umsetzen würden zu denen uns nur leider die Zeit fehlt. Zu ein zwei dieser Sachen, haben wir bereits eine Vision oder auch einen konkreteren Plan, den wir zeitlich jedoch noch nicht umsetzen konnten.
-## Fragebogen export zu OnlineSurveys oder Chatbots
+## Fragebogen Export zu OnlineSurveys oder Chatbots
 Wir hätten gerne die Möglichkeit, die erstellen Fragebögen nicht nur über das Telefon anzubieten. Die Möglichkeit direkt einen Chatbot, eine Web-App etc. anzubieten würde helfen um den Patienten viele verschiedene Möglichkeiten der Selbstdiagnose zu bieten, ohne einen Mehraufwand bei der Erstellungen zu verursachen
 ## Vision automatisierte Symtomerkennung
 Wir stehen im Austausch mit verschiedenen internationalen Medizinprofessoren um eine Möglichkeit der automatisierten Symptomerkennung mit Hilfe von künstlicher Intelligenz zu prüfen. Patienten tendieren dazu, ihre Symptome nicht objektiv zu beschreiben, eine automatisierte Erkennung von Kurzatmigkeit und anderen Atemwegsproblemen könnte medizinischem Personal, bei einer Diagnose helfen.  
@@ -126,7 +127,7 @@ Vielen Dank gilt vor allen unseren Teammitgliedern die uvon Tag 1 an Nächte lan
 ## Helfer, Hackathons
 Vielen Dank gilt weiterhin den Organisatoren der Hackathons WirvsVirus, VsVirus, CodevsCovid19, PandemicResponse Hackathon. Nicht nur haben ihre Jurys einen exzellenten Geschmack bewiesen, wir wurden des weiteren auch immer während unseren Vorhaben exzellent unterstützt und haben viele tolle Experten kennengelernt. Im Speziellen wollen wir uns bedanken bei Dr. Thieme von der Charité Berlin für die großartigen Einblicke, die er uns geben konnte zu Beginn der Pandemie und dafür, dass er unseren Fokus auf die wichtigen Bereiche gelenkt hat. Bei Holke Brammer von Projekt Together der viel organisiert hat und uns mit den richtigen Experte zusammengebracht hat. Bei Silvan Leihbacher, Yannick Zehnder und Thimo Hahn von Hack Zürich für die Motivation in den Dürrenperioden, sowie für die Denkanstöße. Sowie bei Dr. Jesus Florer Soler von der Universisdad Madrid und bei Dr. Hugo Alexandre Ferreira Universidade de Lisbo für die fachliche Expertise.   
 ## Regierungen
-Desweiteren möchten wir uns bei der Bundesregierung speziell dem Bundeskanzleramt bedanken für die Durchführung des Hackathons und des Solution Enablers. Außerdem gilt unsere Dank dem Bundesministerium für Bildung und Forschung sowie dem Prototypefund für die finanzielle Unterstützung unseres Vorhabens. Ebenfalls bedanken möchten wir uns bei der Schweizer Regierung für Ihre fachliche und monitäre Unterstützung des Vorhabens, sowie bei der amerikanischen Regierung und des Department of Health & Human Services für die Unterstützung. 
+Desweiteren möchten wir uns bei der Bundesregierung speziell dem Bundeskanzleramt bedanken für die Durchführung des Hackathons und des Solution Enablers. Außerdem gilt unsere Dank dem Bundesministerium für Bildung und Forschung sowie dem Prototypefund für die finanzielle Unterstützung unseres Vorhabens. Ebenfalls bedanken möchten wir uns bei der Schweizer Regierung für Ihre fachliche und monetäre Unterstützung des Vorhabens, sowie bei der amerikanischen Regierung und des Department of Health & Human Services für die Unterstützung. 
 ## privater Dank
 Vielen Dank geht auch an alle Freunde, Verlobte, Bekannte und Familienmitglieder, die unsere Gefühlsspektren die von fassungsloser Enttäuschung bis hin zu ungerechtfertigter Angeberei reichten, ertragen mussten. 
 #FAQ
