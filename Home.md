@@ -121,14 +121,15 @@ Es gibt noch vielerlei Dinge, die wir gerne umsetzen würden zu denen uns nur le
 Wir hätten gerne die Möglichkeit, die erstellen Fragebögen nicht nur über das Telefon anzubieten. Die Möglichkeit direkt einen Chatbot, eine Web-App etc. anzubieten würde helfen um den Patienten viele verschiedene Möglichkeiten der Selbstdiagnose zu bieten, ohne einen Mehraufwand bei der Erstellungen zu verursachen
 # Vision automatisierte Symtomerkennung
 Wir stehen im Austausch mit verschiedenen internationalen Medizinprofessoren um eine Möglichkeit der automatisierten Symptomerkennung mit Hilfe von künstlicher Intelligenz zu prüfen. Patienten tendieren dazu, ihre Symptome nicht objektiv zu beschreiben, eine automatisierte Erkennung von Kurzatmigkeit und anderen Atemwegsproblemen könnte medizinischem Personal, bei einer Diagnose helfen.  
-#Danksagung
+# Danksagung
 Vielen Dank gilt vor allen unseren Teammitgliedern die uns von Tag 1 Nächte lang durchgearbeitet haben im Speziellen Aaron Szerencses, Alexander Schoenhals, Anna Lueders, Christopher Seidemann, Fabian Lueders, Philip Ehret, Ruben Koch, and Thomas Hepp die dieses Projekt ohne Erwartung einer finanzielle Unterstützung getragen haben haben 
- ## Helfer, Hackathons
+## Helfer, Hackathons
 Vielen Dank gilt weiterhin den Organisatoren der Hackathons WirvsVirus, VsVirus, CodevsCovid19, PandemicResponse Hackathon. Nicht nur haben ihre Jurys einen exzellenten Geschmack bewiesen, wir wurden des weiteren auch immer während unseren Vorhaben exzellent unterstützt und haben viele tolle Experten kennengelernt. Im Speziellen wollen wir uns bedanken bei Dr. Thieme von der Charité Berlin für die großartigen Einblicke, die er uns geben konnte zu Beginn der Pandemie und dafür, dass er unseren Fokus auf die wichtigen Bereiche gelenkt hat. Bei Holke Brammer von Projekt Together der viel organisiert hat und uns mit den richtigen Experte zusammengebracht hat. Bei Silvan Leihbacher, Yannick Zehnder und Thimo Hahn von Hack Zürich für die Motivation in den Dürrenperioden, sowie für die Denkanstöße. Sowie bei Dr. Jesus Florer Soler von der Universisdad Madrid und bei Dr. Hugo Alexandre Ferreira Universidade de Lisbo für die fachliche Expertise.   
- ## Regierungen
-Desweiteren möchten wir uns bei der Bundesregierung speziell dem Bundeskanzleramt bedanken für die Durchführung des Hackathons und des Solution Enablers. Außerdem gilt unsere Dank dem Bund
+## Regierungen
+Desweiteren möchten wir uns bei der Bundesregierung speziell dem Bundeskanzleramt bedanken für die Durchführung des Hackathons und des Solution Enablers. Außerdem gilt unsere Dank dem Bundesministerium für Bildung und Forschung sowie dem Prototypefund für die finanzielle Unterstützung unseres Vorhabens. Ebenfalls bedanken möchten wir uns bei der Schweizer Regierung für Ihre fachliche und monitäre Unterstützung des Vorhabens, sowie bei der amerikanischen Regierung und des Department of Health & Human Services für die Unterstützung. 
 
-FAQ
-- Seid ihr Behinert?!!?
--- ja
-```
+
+#FAQ
+## Seid ihr Behinert?!!?
+###ja
+###
