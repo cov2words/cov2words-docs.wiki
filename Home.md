@@ -16,13 +16,8 @@
 1. <a href="#Eval">Auswertung evaluieren</a>
 1. <a href="#Export">Fragebogen exportieren</a>
   1. <a href="#Lookout">Ausblick</a>
-  1. <a href="#Common-Patterns-FailSilent">Fail Silent</a>
-  1. <a href="#Common-Patterns-FallbackStatic">Fallback: Static</a>
-  1. <a href="#Common-Patterns-FallbackStubbed">Fallback: Stubbed</a>
-  1. <a href="#Common-Patterns-FallbackCacheViaNetwork">Fallback: Cache via Network</a>
-  1. <a href="#Common-Patterns-PrimarySecondaryWithFallback">Primary + Secondary with Fallback</a>
-  1. <a href="#Common-Patterns-Sempahore">Client Doesn&#8217;t Perform Network Access</a>
-  1. <a href="#Common-Patterns-GetSetGet">Get-Set-Get with Request C
+  1. <a href="#Danksagung">Danksagung</a>
+ 
 <a name='Start'/>
 
 # Der Start
@@ -176,6 +171,8 @@ Es gibt noch vielerlei Dinge, die wir gerne umsetzen würden zu denen uns nur le
 Wir hätten gerne die Möglichkeit, die erstellen Fragebögen nicht nur über das Telefon anzubieten. Die Möglichkeit direkt einen Chatbot, eine Web-App etc. anzubieten würde helfen um den Patienten viele verschiedene Möglichkeiten der Selbstdiagnose zu bieten, ohne einen Mehraufwand bei der Erstellungen zu verursachen
 ## Vision automatisierte Symtomerkennung
 Wir stehen im Austausch mit verschiedenen internationalen Medizinprofessoren um eine Möglichkeit der automatisierten Symptomerkennung mit Hilfe von künstlicher Intelligenz zu prüfen. Patienten tendieren dazu, ihre Symptome nicht objektiv zu beschreiben, eine automatisierte Erkennung von Kurzatmigkeit und anderen Atemwegsproblemen könnte medizinischem Personal, bei einer Diagnose helfen.  
+<a name='Danksagung'/>
+
 # Danksagung
 Vielen Dank gilt vor allen unseren Teammitgliedern die uvon Tag 1 an Nächte lang durchgearbeitet haben, im Speziellen Aaron Szerencses, Alexander Schoenhals, Anna Lueders, Christopher Seidemann, Fabian Lueders, Philip Ehret, Ruben Koch, und Thomas Hepp die dieses Projekt ohne Erwartung einer finanzielle Unterstützung getragen haben.
 ## Helfer, Hackathons
