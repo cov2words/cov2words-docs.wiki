@@ -86,17 +86,22 @@ Nach dem Sie sich in Amazon connect angemeldet haben, können Sie ihre erste Tel
 
 ## Amazon Lambda
 
-UM Amazon Lambda einzurichten gehen wir genauso vor wie bei der Connect Instanz. Wir loggen uns in die Amazon Web Services ein und geben Lambda in die Suchfunktion ein. Anschließendfolgt wie ein geführter Leitfaden
+Um Amazon Lambda einzurichten gehen wir genauso vor wie bei der Connect Instanz. Wir loggen uns in die Amazon Web Services ein und geben Lambda in die Suchfunktion ein. Anschließend folgt wieder ein geführter Leitfaden
 
 - Region auswählen -> Frankfurt 
 - Create function
 
 
-### funktion anlegen und import aus template
+### Lamdafunktion anlegen und Import aus Template
 
-Funktionname: determineWordsForApp
-Laufzeit: Node.js  
-Funktion erstellen
+Um eine neue Funktion anzulegen klicken Sie auf neue Funktion
+
+- Funktionsname: determineWordsForApp
+- Laufzeit: Node.js  
+- Funktion erstellen drücken
+
+Anschließen muss folgender Text in die jason Datei kopiert werden: 
+
 "Hier kommt Programmiertext rein WOOHOOOw js
 <a name='Firebase'/>
 
@@ -105,10 +110,12 @@ google cloud *wikitext suchen*
 
 ### Projekt anlegen
 
-Linksoben neben firebase, namen vergeben, ++ 
-Projektübersicht
+Nachdem Sie sich in Firebase eingeloggt haben, legen Sie bitte ein neues Projekt an. Dies geht links oben, neben dem Firebaseschriftzug. Anschließen geben Sie einen Namen, den Sie sich merken können an und wechseln Sie in die Projektübersicht
 
-#### Authentication E-Mail-Adresse/Passwort anlegen
+#### Authentifizierung anlegen
+
+Um die Authentifizierung im späteren System zu ermöglichen müssen Sie eine Anmeldemethode wählen.
+
 Authentication / unter reiter ENtwicklung auswählen / Anmeldemethode einrichten / Email einrichten 
 
 #### potentiellen Editor anlegen entweder direkt in firebase console oder über webapp signup
