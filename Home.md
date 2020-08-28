@@ -27,40 +27,59 @@ Es liegt somit im Ermessen des Anrufers, ob er seine Antworten durch Weitergabe 
 
 # Der Start
 
-Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
+Im folgenden Abschnitt werden die Grundvoraussetzungen geklärt, die zur Bedienung der Cov2Words Webapp nötig sind. Auch wenn es nach viel aussieht sollte es Ihnen möglich sein, auch ohne große Kenntnisse in den vorgestellten Technologien, eine lauffähige Hotline in 1h-2h zu realisieren. Das haben zu mindest unsere Tests gezeigt. Sollten Sie trotzdem auf irgendwelche Probleme stoßen, die Sie nicht lösen können, zögern Sie nicht und kontaktieren Sie uns im Slack https://join.slack.com/t/cov2words/shared_invite/zt-gxpfrfid-pi06UQM~bDh8TzZNzG_vGQ oder per Mail.  
+
 <a name='Voraussetzung'/>
 
 ## Voraussetzungen 
 
-Zum  Betreiben  ADmin mit Knetnissen über AWS Fire /Base USer mit AUssagenlogikverständnis
-Anazon AWS Cloud Account, mit Permission  Möglichkeit eine Nummer zu Hosten, 
+Die Voraussetzung zum Betreiben der cov2words-Webapp sind: 
+-AWS Cloud Account
+-Firebase Account
+-User mit Verständnis von Aussagenlogik 
 
 
-### aws, 
-AWS beschreiben
 
-#### IAM roles, t, Amazon Lambda
-AWS Permissions nötig: AWSLambdaFullAccess, AWSServiceRoleForAmazonConnect Connect: Hotline  vorstellen Tool;
+### aws
+Amazon web services ist ein Dienst der eine IT-Infrastruktur auf Abruf bietet. Wir nutzen diesen Service in erster Linie um mit Hilfe von Connect ein digitales Callcenter zu betrieben. Außerdem nutzen wir verschiedene andere Dienste um Berechnungen durchzuführen und eine Webseite zu betreiben. 
+
+
+#### IAM Rollen
+
+Innerhalb des aws bekommt ein Nutzer verschiedene Rollen, mit denen er Zugriff auf verschiedene Anwendungen bekommt. Sie werden bei Amazon Permission genannt. Um unser Produkt zu hosten brauchen sie folgende Permission:
+-AWSLambdaFullAccess
+-AWSServiceRoleForAmazonConnect
 
 #### Amazon Connect
 
- Connect: Hotline  vorstellen Too
+Amazon Connect ist ein digitales Callcenter. Es bietet dem Anwender die Möglichkeit verschiedene Gesprächsabläufe vorzudefinieren und automatisiert oder auch mit realen Menschen verschiedene Abläufe durchzuspielen. Wir nutzen Amazon Connect um den Anrufer durch den Fragebogen zu führen und ihm am Ende eine Handlungsempfehlung zu übergeben. Grundkenntnisse in Amazon Connect sind zu empfehlen, das Tool ist jedoch so intuitiv, dass es keine Herausforderung für einen IT-versierten Nutzer sein sollte. 
 
 #### Amazon Lambda 
 
-Funktionen / Rechenroutingen / Logikaussagen anlegen, die innerhalb der Cloud ausgeführt werden. Diese Funktionen werden von der Connect Instanz verwendet um Dinge zu berechnen 
+Amazon Lambda ist ein Dienst der Rechenroutinnen innerhalb der Cloud ausführt. Wir nutzen den Dienst um die Auswertung für den Patienten innerhalb von der Connect Instanz zu berechnen.  
 
 ### firebase 
 
-Cloudplattform von google  um authentifizierung zu steuern & Fragebögen zu speichern.
+Ist die Cloudplattform von google. Wir nutzen firebase für die Authentifizierung und um die Fragebögen zu speichern.
 <a name='Connect'/>
 
 ## Amazon connect Instanz einrichten
-Region auswählen, subdomain namen, Admin anlegen, eingehende + ausgehende, überprüfen sie die eingaben, Instanz wird eingerichtet. sie können die instanz über die eingebene URL erreichen
 
-### Telefonnummer request
-nach dem einloggen können weiter nutzeranlegen aber als erstes telefnummer beantragen, dashbord 3 punkt gegabelte Pfeile, Option Telefonnummer verwalten. 
-Dort kann man neue nummern beantragen und bearbeiten und löschen, Beschreibung  und eventuell einen Testablauf hinterlege. GUT GEMACHt 
+Um die Amazon Connect Instanz einzurichten, meldet man sich in den amazon web services an. In der Suchleiste sucht man nun nach Connect. Und wählt Amazon Connect einrichten aus. Der nun folgende Leitfaden ist relativ intuitiv. Unten ist beschrieben, welche Auswahl zu treffen sind. 
+
+
+- Region auswählen, -> Frankfurt
+- subdomain namen -> frei wählbar
+- Admin anlegen,
+- eingehende + ausgehende, 
+- überprüfen sie die Eingaben,  
+
+Anschließend wird die Instanz eingerichtet, das dauert ca. 60 Sekunden. Anschließend können Sie die Instanz über die URL erreichen und sich mit dem angelegten Admin einloggen.
+
+### Telefonnummer beantragen
+
+Nach dem Sie sich in Amazon connect angemeldet haben, können Sie ihre erste Telefonnummer beantragen. Hierzu wählen Sie auf der linken Dashboard Leiste der Symbol mit dem aufgegabelten Pfeil und wählen Sie die Unter-Option Telefonnummer verwalten. Dort kann man eine neue Nummern beantragen, bearbeiten und löschen. Um eine neue Nummer zu beantragen sollten sie eine Beschreibung hinterlegen. Um eine deutsche Nummer zu bekommen oder eine existierende Nummer zu nutzen, müssen Sie sich an den Support von Amazon wenden. Für Testzwecke empfehlen wir Ihnen erst ein mal eine dänische Nummer zu beantragen, da diese direkt verfügbar sind.  
+
 
 <a name='Lambda'/>
 
