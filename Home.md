@@ -47,8 +47,9 @@ Amazon web services ist ein Dienst der eine IT-Infrastruktur auf Abruf bietet. W
 #### IAM Rollen
 
 Innerhalb des aws bekommt ein Nutzer verschiedene Rollen, mit denen er Zugriff auf verschiedene Anwendungen bekommt. Sie werden bei Amazon Permission genannt. Um unser Produkt zu hosten brauchen sie folgende Permission:
--AWSLambdaFullAccess
--AWSServiceRoleForAmazonConnect
+
+- AWSLambdaFullAccess
+- AWSServiceRoleForAmazonConnect
 
 #### Amazon Connect
 
@@ -84,10 +85,15 @@ Nach dem Sie sich in Amazon connect angemeldet haben, können Sie ihre erste Tel
 <a name='Lambda'/>
 
 ## Amazon Lambda
-Region auswählen, Create function
+
+UM Amazon Lambda einzurichten gehen wir genauso vor wie bei der Connect Instanz. Wir loggen uns in die Amazon Web Services ein und geben Lambda in die Suchfunktion ein. Anschließendfolgt wie ein geführter Leitfaden
+
+- Region auswählen -> Frankfurt 
+- Create function
 
 
 ### funktion anlegen und import aus template
+
 Funktionname: determineWordsForApp
 Laufzeit: Node.js  
 Funktion erstellen
