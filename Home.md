@@ -125,7 +125,7 @@ Um die Authentifizierung im späteren System zu ermöglichen müssen Sie in Fire
 
 Sie können nun über Firebase einen ersten Nutzer mit Email und Passwort anlegen, dies kann er auch später selbst über die Web-App machen. 
 
-#### Database anlegen/ regeln konfigurtieren
+#### Database anlegen/ Regeln konfigurieren
 
 Um die Gesprächsabläufe zu speichern, läuft im Hintergrund eine kleine Datenbank ebenfalls auf Firebase Basis. Die Instanz lässt sich folgendermaßen starten:
 
@@ -137,6 +137,7 @@ Der Entrypoint der Datenbank, der Ihnen angezeigt wird, müssen Sie sich für sp
 
 RULES: 
 
+```javascript
 {
 	"rules": {
     ".read": "auth != null",
@@ -147,10 +148,14 @@ RULES:
   },
 }
 
+```
+
 Datenbank-Endpunkt in den Source COde im Unterverzeichnis environments in der Datei environment.ts setzen.
-Dort müssen auch die Projekt Credentials eingetragen werden. Diese findet man bei Firebase unter Einstellung (Zahnrad) / Projekteinstellung / Allgemein 
-
-
+Dort müssen auch die Projekt Credentials eingetragen werden. 
+Diese findet man bei Firebase unter 
+- Einstellung (Zahnrad)
+- Projekteinstellung
+- Allgemein 
 
 
 
