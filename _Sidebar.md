@@ -2,7 +2,7 @@
 * [Voraussetzungen](https://github.com/cov2words/cov2words-docs/wiki/Voraussetzungen)
 * [Amazon Connect einrichten](https://github.com/cov2words/cov2words-docs/wiki/Amazon-Connect-einrichten)
 * [Amazon Lambda einrichten](https://github.com/cov2words/cov2words-docs/wiki/Amazon-Lambda-einrichten)
-* [google Firebase konfigurieren](https://github.com/cov2words/cov2words-docs/wiki/Google-Firebase-einrichten)
+* [Firebase konfigurieren](https://github.com/cov2words/cov2words-docs/wiki/Google-Firebase-einrichten)
 * [Voraussetzungen](https://github.com/cov2words/cov2words-docs/wiki/Voraussetzungen)
 * [Voraussetzungen](https://github.com/cov2words/cov2words-docs/wiki/Voraussetzungen)
 * [Voraussetzungen](https://github.com/cov2words/cov2words-docs/wiki/Voraussetzungen)
