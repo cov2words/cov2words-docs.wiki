@@ -91,6 +91,7 @@ Um Amazon Lambda einzurichten gehen wir genauso vor wie bei der Connect Instanz.
 - Region auswählen -> Frankfurt 
 - Create function
 
+Der Link zur Lambdafunktion, wird später beim Export des Fragebogens wichtig. Sie können Ihn entweder Zwischenspeichern oder hier her später zurück kehren.
 
 ### Lamdafunktion anlegen und Import aus Template
 
@@ -114,18 +115,25 @@ Nachdem Sie sich in Firebase eingeloggt haben, legen Sie bitte ein neues Projekt
 
 #### Authentifizierung anlegen
 
-Um die Authentifizierung im späteren System zu ermöglichen müssen Sie eine Anmeldemethode wählen.
+Um die Authentifizierung im späteren System zu ermöglichen müssen Sie in Firebase eine Anmeldemethode wählen. Dazu gehen Sie folgendermaßen vor
+- Reiter Entwicklung auswählen
+- Anmeldemethode einrichten auswählen
+- Email einrichten
+ 
 
-Authentication / unter reiter ENtwicklung auswählen / Anmeldemethode einrichten / Email einrichten 
+#### Nutzer anlegen 
 
-#### potentiellen Editor anlegen entweder direkt in firebase console oder über webapp signup
-im oberen Tabb Users auswählen und initialen Nutzer mit email und pw vergeben
-
+Sie können nun über Firebase einen ersten Nutzer mit Email und Passwort anlegen, dies kann er auch später selbst über die Web-App machen. 
 
 #### Database anlegen/ regeln konfigurtieren
-Etwickling Realtime Database (linke Spalte) 
-Datenbank erstellen im Sperrmodus
-Entrypoint der Datenbank kopieren wichtig später
+
+Um die Gesprächsabläufe zu speichern, läuft im Hintergrund eine kleine Datenbank ebenfalls auf Firebase Basis. Die Instanz lässt sich folgendermaßen starten:
+
+- Sie wählen wieder Entwicklung aus
+- dort dann die Realtime Database 
+- anschließend Datenbank erstellen im Sperrmodus
+
+Der Entrypoint der Datenbank, der Ihnen angezeigt wird, müssen Sie sich für später kopieren in eine Zwischenablage.
 
 RULES: 
 
@@ -152,43 +160,46 @@ Dort müssen auch die Projekt Credentials eingetragen werden. Diese findet man b
 
 
 ## Aufspielen Clinic WebApp
-git clone  / npm start eventuell / github page / aws amplify
+
+Die Clinic Webapp ist das Frontend für den späteren Nutzer und auch das Tool für die spätere Auswertung. Clonen Sie dafür das Repository und hosten Sie es entweder auf einem eigenen Webserver oder über aws amplify / github pages etc. 
+
+
 <a name='User'/>
 
 # Anwendungsfälle
-es gibt 2 Anwänder, einen Admin, der alles verwaltet und einen Nutzer, der die Aussagenlogikerstellt und den eigentlichen Fragebogen
 
-<a name='Admin'/>
+wir unterscheiden 2 Rollen in unserem Prozess. Auf der einen Seite gibt es einen Admin, der alles verwaltet und aufsetzt und das Backend betreut. Auf der anderen Seite haben wir einen Nutzer, der die eigentlichen Fragebögen erstellt und die logische Auswertung dieser macht. Beide erfordern nicht viel technisches Hintergrundwissen, allerdings sollte der spätere Nutzer Aussagelogik verstehen können. 
+
+<a name='Admin'/>r
 
 ## Administrator
-Verwalten und konfigurieren der Systeme, er k
 
-### Nutzer anlegen im Backend
+Der Administrator verwaltet und konfiguriert die Systeme. Neben der Nutzerverwaltung kümmert er sich in erster Linie darum, dass die Fragebögen die der Nutzer erstellt in der Amazon Cloud hinterlegt werden. 
 
-Neben der Funktion, das sich Nutzer selbst anlegen können, kann der Admin einen Nutzer anlegen. Dies macht er über google Firebase
-Unter Authentication Users, kann er Nutzer anlegen, löschen und auch die Passwörter der Nutzer zurücksetzen. 
+### Nutzer anlegen im Backend / Passwörter
+
+Neben der Funktion, das sich Nutzer selbst anlegen können, kann auch der Admin einen Nutzer anlegen. Dies macht er über google Firebase
+Unter dem Punkt Authentication: Users, kann er Nutzer anlegen, löschen und auch die Passwörter der Nutzer zurücksetzen. 
 
 ###  Telefonnummer anlegen im Amazon Connect
 
-nach dem einloggen können weiter nutzeranlegen aber als erstes telefnummer beantragen, dashbord 3 punkt gegabelte Pfeile, Option Telefonnummer verwalten. 
-Dort kann man neue nummern beantragen und bearbeiten und löschen, Beschreibung  und eventuell einen Testablauf hinterlege. Bei eigenenr Nummer / lokaler deutscher Nummer, amazon support kontaktionen
+Nach dem Sie sich in Amazon connect angemeldet haben, können Sie ihre erste Telefonnummer beantragen. Hierzu wählen Sie auf der linken Dashboard Leiste der Symbol mit dem aufgegabelten Pfeil und wählen Sie die Unter-Option Telefonnummer verwalten. Dort kann man eine neue Nummern beantragen, bearbeiten und löschen. Um eine neue Nummer zu beantragen sollten sie eine Beschreibung hinterlegen. Um eine deutsche Nummer zu bekommen oder eine existierende Nummer zu nutzen, müssen Sie sich an den Support von Amazon wenden. Für Testzwecke empfehlen wir Ihnen erst ein mal eine dänische Nummer zu beantragen, da diese direkt verfügbar sind.
 
 
-### Transfer Questionnaire: Fragebogen Export aus Clinic App + Import in Amazon Connect
-Prosa zum pRozess why? 
+### Transfer Fragebogen
 
-Link zum User Export / zum Importieren des Fragebogens  Amazon connect : Drei gegablter Pfiel -> Contact Flow -> Creat new Contact flow 
-LInks oben / Namen vergeben... 
-Rechts oben Import flow
-json datei hochladen 
+Wenn der Nutzer einen Fragebogen fertiggestellt hat, meldet er sich beim Admin, damit dieser Ihn exportiert und in Amazon Connect importieren kann. Der Nutzer hat zwar die Möglichkeit selbst den Fragebogen zu exportieren, er braucht dafür jedoch die Verknüpfung zur aws Lambda Funktion.
+
 
 #### Fragebogen exportieren
-Link zum User Export / zum Importieren des Fragebogens  Amazon connect : Drei gegablter Pfiel -> Contact Flow -> Creat new Contact flow 
+
+Um den Fragebogen zu exportieren, gehen man auf Clinic Covapp, die auf dem gewählten Webserve gehostet wird.  Nach der Authentifizierung wählt man den Fragebogen der zu exportieren ist aus und drückt auf den "Download"-Knopf. Anschließen öffnet sich ein Fenster
 
 #### Lambdafunktion einbinden (einbinden) in importierten Contactflow
 
-Beim Export den AMazonLamday funktion einbinden
-Link unter aws lambda rechts oben aws  
+In dem Fenster muss nun die AmazonLambda Funktion eingeben werden.
+Sie finden die Verknüpfung zum Funktion in Ihrem aws Account unter lambda, ist recht oben ein korpierbarer Link 
+  
 
 #### import in amazon connect  
 
@@ -199,11 +210,6 @@ json datei hochladen
 Save publish 
 zuerst ende dann d höchste nummerierung dann absteigend am ende Start / referenziert auf Ende
 
-
-
-#### Lambdafunktion einbinden (einbinden) in importierten Contactflow
-
-Siehe oben 
 
 
 #### Telefonnummer mit Contactflow verbinden
