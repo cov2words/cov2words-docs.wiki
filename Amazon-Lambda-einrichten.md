@@ -87,6 +87,8 @@ exports.handler = function (event, context, callback) {
 }
 
 ```
+![NotLikeThisEmote](https://emoji.gg/assets/emoji/5960_NotLikeThis.png "Not like this!")
+
 evaluate.js:
 ```javascript
 const generateXMLPayload = (answers, languageCode) => {
