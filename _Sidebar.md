@@ -1,4 +1,4 @@
-* [Home](https://github.com/cov2words/cov2words-docs/wiki)
+* [Inhaltsverzeichnis](https://github.com/cov2words/cov2words-docs/wiki)
 * [Voraussetzungen](https://github.com/cov2words/cov2words-docs/wiki/Voraussetzungen)
 * [Amazon Connect einrichten](https://github.com/cov2words/cov2words-docs/wiki/Amazon-Connect-einrichten)
 * [Amazon Lambda einrichten](https://github.com/cov2words/cov2words-docs/wiki/Amazon-Lambda-einrichten)
