@@ -6,8 +6,7 @@ Neben einer kompetenten Handlungsempfehlungen und Informationen zum weiteren Vor
 Es liegt somit im Ermessen des Anrufers, ob er seine Antworten durch Weitergabe der Wörter an Dritte weitergibt. Kliniken und Praxen nutzen bereits den QR-Code als Schnittstelle für ihre existierenden Krankenhausinformationssysteme. Wir wandeln das Wortpaar ebenfalls in einen standardisierten QR-Code um und stützen somit den bereits existierenden Prozess.
 
 ## Tabelle
-1. <a href="#Start">Der Start</a>
-2. <a href="https://github.com/cov2words/cov2words-docs/wiki/Voraussetzungen">Vorausetzungen</a>
+1. <a href="https://github.com/cov2words/cov2words-docs/wiki/Voraussetzungen">Vorausetzungen</a>
 1. <a href="#Connect">Amazon Connect</a>
 1. <a href="#Lambda">Amazon Lambda</a>
 1. <a href="#Firebase">Firebase</a>
@@ -25,45 +24,7 @@ Es liegt somit im Ermessen des Anrufers, ob er seine Antworten durch Weitergabe 
  
 <a name='Start'/>
 
-# Der Start
 
-Im folgenden Abschnitt werden die Grundvoraussetzungen geklärt, die zur Bedienung der Cov2Words Webapp nötig sind. Auch wenn es nach viel aussieht sollte es Ihnen möglich sein, auch ohne große Kenntnisse in den vorgestellten Technologien, eine lauffähige Hotline in 1h-2h zu realisieren. Das haben zu mindest unsere Tests gezeigt. Sollten Sie trotzdem auf irgendwelche Probleme stoßen, die Sie nicht lösen können, zögern Sie nicht und kontaktieren Sie uns im [Slack](https://join.slack.com/t/cov2words/shared_invite/zt-gxpfrfid-pi06UQM~bDh8TzZNzG_vGQ) oder per [Mail](fl@2words.org).  
-
-<a name='Voraussetzung'/>
-
-## Voraussetzungen 
-
-Die Voraussetzung zum Betreiben der cov2words-Webapp sind: 
--AWS Cloud Account
--Firebase Account
--User mit Verständnis von Aussagenlogik 
-
-
-
-### aws
-Amazon web services ist ein Dienst der eine IT-Infrastruktur auf Abruf bietet. Wir nutzen diesen Service in erster Linie um mit Hilfe von Connect ein digitales Callcenter zu betrieben. Außerdem nutzen wir verschiedene andere Dienste um Berechnungen durchzuführen und eine Webseite zu betreiben. 
-
-
-#### IAM Rollen
-
-Innerhalb des aws bekommt ein Nutzer verschiedene Rollen, mit denen er Zugriff auf verschiedene Anwendungen bekommt. Sie werden bei Amazon Permission genannt. Um unser Produkt zu hosten brauchen sie folgende Permission:
-
-- AWSLambdaFullAccess
-- AWSServiceRoleForAmazonConnect
-
-#### Amazon Connect
-
-Amazon Connect ist ein digitales Callcenter. Es bietet dem Anwender die Möglichkeit verschiedene Gesprächsabläufe vorzudefinieren und automatisiert oder auch mit realen Menschen verschiedene Abläufe durchzuspielen. Wir nutzen Amazon Connect um den Anrufer durch den Fragebogen zu führen und ihm am Ende eine Handlungsempfehlung zu übergeben. Grundkenntnisse in Amazon Connect sind zu empfehlen, das Tool ist jedoch so intuitiv, dass es keine Herausforderung für einen IT-versierten Nutzer sein sollte. 
-
-#### Amazon Lambda 
-
-Amazon Lambda ist ein Dienst der Rechenroutinnen innerhalb der Cloud ausführt. Wir nutzen den Dienst um die Auswertung für den Patienten innerhalb von der Connect Instanz zu berechnen.  
-
-#### Google Firebase
-
-Wir nutzen google Firebase für die Authentifizierung und das Speichern der Fragebögen.
-
-<a name='Connect'/>
 
 ## Amazon connect Instanz einrichten
 
