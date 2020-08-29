@@ -18,5 +18,20 @@ Um eine neue Funktion anzulegen klicken Sie auf neue Funktion
 - Funktion erstellen drücken
 
 Anschließen muss folgender Text in die jason Datei kopiert werden: 
+```javascript
+{
+	"rules": {
+    ".read": "auth != null",
+    ".write": false,
+    "questionaire": {
+      ".indexOn": "metadata/owner",
+      ".read": "auth != null",
+      ".write": "auth !=null",
+      "$questionaire": {
+        ".read": "data.child('metadata').child('owner').val() == auth.uid",
+        ".write": "data.child('metadata').child('owner').val() == auth.uid"
+      }
+    }
+  },
 
-"Hier kommt Programmiertext rein WOOHOOOw js
+```
