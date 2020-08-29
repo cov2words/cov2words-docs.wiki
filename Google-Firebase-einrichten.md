@@ -5,7 +5,7 @@ google cloud *wikitext suchen*
 
 Nachdem Sie sich in Firebase eingeloggt haben, legen Sie bitte ein neues Projekt an. Dies geht links oben, neben dem Firebaseschriftzug. Anschließen geben Sie einen Namen, den Sie sich merken können an und wechseln Sie in die Projektübersicht
 
-#### Authentifizierung anlegen
+### Authentifizierung anlegen
 
 Um die Authentifizierung im späteren System zu ermöglichen müssen Sie in Firebase eine Anmeldemethode wählen. Dazu gehen Sie folgendermaßen vor
 - Reiter Entwicklung auswählen
@@ -13,11 +13,11 @@ Um die Authentifizierung im späteren System zu ermöglichen müssen Sie in Fire
 - Email einrichten
  
 
-#### Nutzer anlegen 
+### Nutzer anlegen 
 
 Sie können nun über Firebase einen ersten Nutzer mit Email und Passwort anlegen, dies kann er auch später selbst über die Web-App machen. 
 
-#### Database anlegen/ Regeln konfigurieren
+### Database anlegen/ Regeln konfigurieren
 
 Um die Gesprächsabläufe zu speichern, läuft im Hintergrund eine kleine Datenbank ebenfalls auf Firebase Basis. Die Instanz lässt sich folgendermaßen starten:
 
