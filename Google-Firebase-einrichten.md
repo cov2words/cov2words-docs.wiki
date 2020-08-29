@@ -1,9 +1,9 @@
-## Firebase
-google cloud *wikitext suchen*
+Wir nutzen google Firebase für die Authentifizierung und das Speichern der Fragebögen.
+
 
 ### Projekt anlegen
 
-Nachdem Sie sich in Firebase eingeloggt haben, legen Sie bitte ein neues Projekt an. Dies geht links oben, neben dem Firebaseschriftzug. Anschließen geben Sie einen Namen, den Sie sich merken können an und wechseln Sie in die Projektübersicht
+Nachdem Sie sich in Firebase eingeloggt haben, legen Sie bitte ein neues Projekt an. Dies geht links oben, neben dem Firebaseschriftzug. Anschließen geben Sie einen Namen, den Sie sich merken können an und wechseln Sie in die Projektübersicht.
 
 ### Authentifizierung anlegen
 
