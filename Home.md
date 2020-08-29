@@ -1,4 +1,4 @@
-![Logo](https://i.ibb.co/Mgqdr31/Logo.jpg =100x20)
+![Logo](https://i.ibb.co/1zHHZBJ/logo.png =100x20)
 
 # Cov2words
 Bürgern, die auf der Suche nach kompetenten Handlungsempfehlungen sind, soll mit einer Hotline eine erste Anlaufstelle geboten werden. Hier wird mit den Anrufern ein umfassender Fragebogen zum Thema Ansteckungsrisiko und gesundheitlicher Situation durchgesprochen. Der durchgeführte Fragebogen ist dem Selbsttest der Berliner Charité nachempfunden.
