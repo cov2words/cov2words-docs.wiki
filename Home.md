@@ -59,6 +59,10 @@ Amazon Connect ist ein digitales Callcenter. Es bietet dem Anwender die Möglich
 
 Amazon Lambda ist ein Dienst der Rechenroutinnen innerhalb der Cloud ausführt. Wir nutzen den Dienst um die Auswertung für den Patienten innerhalb von der Connect Instanz zu berechnen.  
 
+#### Google Firebase
+
+Wir nutzen google Firebase für die Authentifizierung und das Speichern der Fragebögen.
+
 <a name='Connect'/>
 
 ## Amazon connect Instanz einrichten
