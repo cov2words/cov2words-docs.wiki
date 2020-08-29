@@ -19,7 +19,7 @@ Sie können nun über Firebase einen ersten Nutzer mit Email und Passwort anlege
 
 ### Database anlegen/ Regeln konfigurieren
 
-Um die Gesprächsabläufe zu speichern, läuft im Hintergrund eine kleine Datenbank ebenfalls auf Firebase Basis. Die Instanz lässt sich folgendermaßen starten:
+Um die Fragebögen zu speichern, läuft im Hintergrund eine kleine Datenbank ebenfalls auf Firebase Basis. Die Instanz lässt sich folgendermaßen starten:
 
 - Sie wählen wieder Entwicklung aus
 - dort dann die Realtime Database 
