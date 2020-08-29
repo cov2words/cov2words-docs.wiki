@@ -210,22 +210,30 @@ Dannach können Sie die Datei herunterladen. Sie erhalten einen Zip Ordner.
 #### Import des Fragebogens in Amazon Connect  
 
 Zum Import in Amazon Connect, wählt man innerhalb der Connect Instanz, die drei gegabelten Pfeil. Dort wählt man Create new Contact Flow aus.
-Zum Import des Fragebogens geht man nun rechts oben auf den blauen Pfeil und wählt import flow aus. Anschließend wählen Sie Dateiname_End aus und importieren Sie diese als erste. Dannach gehen Sie auf Save und anschließend auf publish.  Dies wiederholen Sie anschließend mit den anderen Jason Datein in absteigender Reihenfolge, bis Sie dann als letztes Start importieren. 
+Zum Import des Fragebogens geht man nun rechts oben auf den blauen Pfeil und wählt import flow aus. Anschließend wählen Sie Dateiname_End aus und importieren Sie diese als erste. Dannach gehen Sie auf Save und anschließend auf publish.  Dies wiederholen Sie anschließend mit den anderen Jason Dateien in absteigender Reihenfolge, bis Sie dann als letztes Start importieren. 
 
-Wichtig:
-
-Jede Datei referenziert auf die nachfolgende Datei. Wird die Reihenfolge beim Import nicht eingehalten, müssen die Endpunkte händisch nachgetragen werden. Dies tun Sie indem Sie auf die rot markierte Stelle klicken und auf die nächste Frage verweisen. 
+>**Wichtig:**
+>
+>Jede Datei referenziert auf die nachfolgende Datei. Wird die Reihenfolge beim Import nicht eingehalten, müssen die Endpunkte händisch nachgetragen >werden. Dies tun Sie indem Sie auf die rot markierte Stelle klicken und auf die nächste Frage verweisen. 
 
 #### Telefonnummer mit Contactflow verbinden
 
-Klicken sie auf die nummer setzen sie datei name_start
+Um den Contact Flow mit einer Nummer zu besetzen, gehen Sie im Amazon Connect auf Weiterleitung und anschließend auf Telefonnummern. 
+Nun klicken Sie auf die Telefonnummer, auf welche der Fragebogen laufen soll. Dort setzten Sie dann als Startpunkt Dateinname_Start.
 
 ### Testen des Fragebogens
 
-Nunner anrufen um zu testen
+Am besten rufen Sie die Nummer an und testen, Sie ob alles geklappt hat.
 
 ### Fragebogen löschen
-Firebase realtime database WILD X drücken
+
+Um einen hinterlegten Fragebogen in der Webapp zu löschen, müssen Sie sic in Firebase einloggen. 
+- Entwicklung
+- Real Time Data Base
+
+Hier sind alle Fragebögen gespeichert, wenn Sie einen löschen wollen so klicken Sie einfach rechts neben den Fragenbogen auf das X. 
+
+Einen Fragebogen in der Connect Instanz zu löschen ist momentan nicht möglich. Aber Sie können einfach bestehende flows überschreiben mit anderen. 
 
 <a name='Nutzer'/>
 
