@@ -79,7 +79,7 @@ Um einen Fragebogen zu importieren den eine andere Quelle erstellt hat, gehen Si
 
 <a name='Auswertung'/>
 
-## Auswertung erstellen 
+### Auswertung erstellen 
 
 Die Auswertung bietet die Möglichkeit dem Anrufer bestimmte Sätze mitzuteilen basierend auf seinen Antworten. Um die Auswertung des Fragebogens zu beginnen, klickt der Nutzer auf die Glühbirne und wird um einen Statement-Namen gebeten.  
   
@@ -109,13 +109,13 @@ Bei einer Radio-Frage sieht eine Wenn dann Fall so aus: Frage 1  == Antwortmögl
 Innerhalb eines Statements können mehrere Bedingungen miteinander verknüpft werden. Hierzu gibt es die logischen und und logischen oder Operatoren. Fügt man innerhalb eines einzelnen Statement eine 2. Condition hinzu, so entsteht zwischen den beiden Conditions automatisch ein freies Feld welches befüllt werden muss 
 <a name='Eval'/>
 
-## Statementbedingungen überprüfen
+### Statementbedingungen überprüfen
 
 Um zu überprüfen, ob man alles logisch ausgefüllt würde, hat man die Möglichkeit ein Prozessdurchlauf in dem Statement-Generator zu machen, hierzu drückt der Nutzer oben auf die Augen Option und gibt die jeweilige Antwortmöglichkeiten für jede Frage ein. Anschließend drückt er auf Eval und bekommt die Antwort die auch der Anrufer bekommen würde. Dieses Werkzeug, soll helfen zu überprüfen, ob die Statements richtig ausgefüllt wurden. 
 
 ### Statement Speichern
 
-Um ein
-<a name='Export'/>
+Um ein Statement zu speichern klickt der Nutzer einfach oben auf die Diskette. 
 
-## Fragebogen exportieren 
+
+### Fragebogen exportieren 
