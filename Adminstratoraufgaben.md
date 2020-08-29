@@ -25,7 +25,10 @@ Um den Fragebogen zu exportieren, gehen man auf Clinic Covapp, die auf dem gewä
 ### Lambdafunktion einbinden (einbinden) in importierten Contactflow
 
 In dem Download Fenster muss nun die AmazonLambda Funktion hinterlegt werden.
-Sie finden die Verknüpfung zum Funktion in Ihrem aws Account unter lambda, ist recht oben ein korpierbarer Link. 
+Sie finden die Verknüpfung zum Funktion in Ihrem aws Account unter lambda und der von ihnen angelegten dertmineWordsforapp - Funktion, ist recht oben ein korpierbarer Link. Er sollte ungefähr so aussehen: 
+```javascript
+arn:aws:lambda:eu-central-1:xxxxxxxxxxx:function:determineWordsForApp
+```
 Dannach können Sie die Datei herunterladen. Sie erhalten einen Zip Ordner.
   
 
