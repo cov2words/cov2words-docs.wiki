@@ -1,6 +1,6 @@
 # Danksagung
 
-Vielen Dank gilt vor allen unseren Teammitgliedern die uvon Tag 1 an Nächte lang durchgearbeitet haben, im Speziellen Aaron Szerencses, Alexander Schoenhals, Anna Lueders, Christopher Seidemann, Fabian Lueders, Philip Ehret, Ruben Koch, und Thomas Hepp die dieses Projekt ohne Erwartung einer finanzielle Unterstützung getragen haben.
+Vielen Dank gilt vor allen unseren Teammitgliedern die von Tag 1 an Nächte lang durchgearbeitet haben, im Speziellen Aaron Szerencses, Alexander Schoenhals, Anna Lueders, Christopher Seidemann, Fabian Lueders, Philip Ehret, Ruben Koch, und Thomas Hepp die dieses Projekt ohne Erwartung einer finanzielle Unterstützung getragen haben.
 
 ## Helfer, Hackathons
 
