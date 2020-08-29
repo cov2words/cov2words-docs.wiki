@@ -5,4 +5,4 @@
 * [Firebase konfigurieren](https://github.com/cov2words/cov2words-docs/wiki/Google-Firebase-einrichten)
 * [Aufspielen der Clinic Webapp](https://github.com/cov2words/cov2words-docs/wiki/Aufspielen-der-Clinic-Webapp)
 * [Administratoraufgaben](https://github.com/cov2words/cov2words-docs/wiki/Adminstratoraufgaben)
-* [Voraussetzungen](https://github.com/cov2words/cov2words-docs/wiki/Voraussetzungen)
+* [Fragebogen erstellen](https://github.com/cov2words/cov2words-docs/wiki/Fragebogen-&-Auswertung-erstellen)
