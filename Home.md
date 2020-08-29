@@ -24,14 +24,6 @@ Es liegt somit im Ermessen des Anrufers, ob er seine Antworten durch Weitergabe 
  
 
 
-
-## Aufspielen Clinic WebApp
-
-Die Clinic Webapp ist das Frontend für den späteren Nutzer und auch das Tool für die spätere Auswertung. Clonen Sie dafür das Repository und hosten Sie es entweder auf einem eigenen Webserver oder über aws amplify / github pages etc. 
-
-
-<a name='User'/>
-
 # Anwendungsfälle
 
 wir unterscheiden 2 Rollen in unserem Prozess. Auf der einen Seite gibt es einen Admin, der alles verwaltet und aufsetzt und das Backend betreut. Auf der anderen Seite haben wir einen Nutzer, der die eigentlichen Fragebögen erstellt und die logische Auswertung dieser macht. Beide erfordern nicht viel technisches Hintergrundwissen, allerdings sollte der spätere Nutzer Aussagelogik verstehen können. 
