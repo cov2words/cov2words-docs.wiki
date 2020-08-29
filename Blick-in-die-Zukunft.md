@@ -1,7 +1,4 @@
  
-
-# Blick in die Zukunft
-
 Es gibt noch vielerlei Dinge, die wir gerne umsetzen würden zu denen uns nur leider die Zeit fehlt. Zu ein zwei dieser Sachen, haben wir bereits eine Vision oder auch einen konkreteren Plan, den wir zeitlich jedoch noch nicht umsetzen konnten.
 
 ## Fragebogen Export zu OnlineSurveys oder Chatbots
