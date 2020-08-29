@@ -7,7 +7,7 @@ Es liegt somit im Ermessen des Anrufers, ob er seine Antworten durch Weitergabe 
 
 ## Tabelle
 1. <a href="#Start">Der Start</a>
-2. <a href="#Voraussetzung">Vorausetzungen</a>
+2. <a href="https://github.com/cov2words/cov2words-docs/wiki/Voraussetzungen">Vorausetzungen</a>
 1. <a href="#Connect">Amazon Connect</a>
 1. <a href="#Lambda">Amazon Lambda</a>
 1. <a href="#Firebase">Firebase</a>
