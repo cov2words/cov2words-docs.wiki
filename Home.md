@@ -14,10 +14,7 @@ Es liegt somit im Ermessen des Anrufers, ob er seine Antworten durch Weitergabe 
 1. <a href="https://github.com/cov2words/cov2words-docs/wiki/Adminstratoraufgaben">Administrator</a>
 1. <a href="https://github.com/cov2words/cov2words-docs/wiki/Fragebogen-&-Auswertung-erstellenn">Fragebogen erstellen</a>
 1. <a href="https://github.com/cov2words/cov2words-docs/wiki/Blick-in-die-Zukunft">Ausblick</a>
-1. <a href="#Danksagung">Danksagung</a>
+1. <a href="https://github.com/cov2words/cov2words-docs/wiki/Danksagungen">Danksagung</a>
+1. <a href="https://github.com/cov2words/cov2words-docs/wiki/Danksagungen">FAQ</a>
 
 
-#FAQ
-
-Seid ihr Behinert?!!?
-ja
