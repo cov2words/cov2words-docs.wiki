@@ -33,12 +33,17 @@ RULES:
 {
 	"rules": {
     ".read": "auth != null",
-    ".write": "auth != null",
+    ".write": false,
     "questionaire": {
-      ".indexOn": "metadata/owner"
+      ".indexOn": "metadata/owner",
+      ".read": "auth != null",
+      ".write": "auth !=null",
+      "$questionaire": {
+        ".read": "data.child('metadata').child('owner').val() == auth.uid",
+        ".write": "data.child('metadata').child('owner').val() == auth.uid"
+      }
     }
   },
-}
 
 ```
 
