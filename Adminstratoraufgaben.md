@@ -29,7 +29,7 @@ Sie finden die Verknüpfung zum Funktion in Ihrem aws Account unter lambda und d
 ```javascript
 arn:aws:lambda:eu-central-1:xxxxxxxxxxx:function:determineWordsForApp
 ```
-Dannach können Sie die Datei herunterladen. Sie erhalten einen Zip Ordner.
+Dannach können Sie die Datei herunterladen. Sie erhalten einen Zip Ordner, der je nach Umfang des Fragebogens mehrere Json Dateien enthält.
   
 
 ### Import des Fragebogens in Amazon Connect  
