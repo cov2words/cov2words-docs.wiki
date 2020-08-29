@@ -42,7 +42,7 @@ RULES:
 
 ```
 
-Datenbank-Endpunkt in den Source COde im Unterverzeichnis environments in der Datei environment.ts setzen.
+Datenbank-Endpunkt in den Source Code im Unterverzeichnis environments in der Datei environment.ts setzen.
 Dort müssen auch die Projekt Credentials eingetragen werden. 
 Diese findet man bei Firebase unter 
 - Einstellung (Zahnrad)
