@@ -20,18 +20,18 @@ Nach dem Sie sich in Amazon connect angemeldet haben, können Sie ihre erste Tel
 Wenn der Nutzer einen Fragebogen fertiggestellt hat, meldet er sich beim Admin, damit dieser Ihn exportiert und in Amazon Connect importieren kann. Der Nutzer hat zwar die Möglichkeit selbst den Fragebogen zu exportieren, er braucht dafür jedoch die Verknüpfung zur aws Lambda Funktion.
 
 
-#### Fragebogen exportieren
+### Fragebogen exportieren
 
 Um den Fragebogen zu exportieren, gehen man auf Clinic Covapp, die auf dem gewählten Webserve gehostet wird.  Nach der Authentifizierung wählt man den Fragebogen der zu exportieren ist aus und drückt auf den "Download"-Knopf. Anschließen öffnet sich ein Fenster
 
-#### Lambdafunktion einbinden (einbinden) in importierten Contactflow
+### Lambdafunktion einbinden (einbinden) in importierten Contactflow
 
 In dem Download Fenster muss nun die AmazonLambda Funktion hinterlegt werden.
 Sie finden die Verknüpfung zum Funktion in Ihrem aws Account unter lambda, ist recht oben ein korpierbarer Link. 
 Dannach können Sie die Datei herunterladen. Sie erhalten einen Zip Ordner.
   
 
-#### Import des Fragebogens in Amazon Connect  
+### Import des Fragebogens in Amazon Connect  
 
 Zum Import in Amazon Connect, wählt man innerhalb der Connect Instanz, die drei gegabelten Pfeil. Dort wählt man Create new Contact Flow aus.
 Zum Import des Fragebogens geht man nun rechts oben auf den blauen Pfeil und wählt import flow aus. Anschließend wählen Sie Dateiname_End aus und importieren Sie diese als erste. Dannach gehen Sie auf Save und anschließend auf publish.  Dies wiederholen Sie anschließend mit den anderen Jason Dateien in absteigender Reihenfolge, bis Sie dann als letztes Start importieren. 
@@ -40,7 +40,7 @@ Zum Import des Fragebogens geht man nun rechts oben auf den blauen Pfeil und wä
 >
 >Jede Datei referenziert auf die nachfolgende Datei. Wird die Reihenfolge beim Import nicht eingehalten, müssen die Endpunkte händisch nachgetragen >werden. Dies tun Sie indem Sie auf die rot markierte Stelle klicken und auf die nächste Frage verweisen. 
 
-#### Telefonnummer mit Contactflow verbinden
+### Telefonnummer mit Contactflow verbinden
 
 Um den Contact Flow mit einer Nummer zu besetzen, gehen Sie im Amazon Connect auf Weiterleitung und anschließend auf Telefonnummern. 
 Nun klicken Sie auf die Telefonnummer, auf welche der Fragebogen laufen soll. Dort setzten Sie dann als Startpunkt Dateinname_Start.
