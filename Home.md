@@ -9,7 +9,7 @@ Es liegt somit im Ermessen des Anrufers, ob er seine Antworten durch Weitergabe 
 1. <a href="https://github.com/cov2words/cov2words-docs/wiki/Voraussetzungen">Vorausetzungen</a>
 1. <a href="https://github.com/cov2words/cov2words-docs/wiki/Amazon-Connect-einrichten">Amazon Connect einrichten</a>
 1. <a href="https://github.com/cov2words/cov2words-docs/wiki/Amazon-Lambda-einrichten">Amazon Lambda einrichten</a>
-1. <a href="#Firebase">google Firebase konfigurieren</a>
+1. <a href="https://github.com/cov2words/cov2words-docs/wiki/Google-Firebase-einrichten">google Firebase konfigurieren</a>
 1. <a href="#webapp">Aufspielen Clinic Webapp</a>
 1. <a href="#User">Anwendungsfälle</a>
 1. <a href="#Admin">Administrator</a>
