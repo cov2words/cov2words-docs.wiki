@@ -1,11 +1,8 @@
-# Anwendungsfälle
-
-wir unterscheiden 2 Rollen in unserem Prozess. Auf der einen Seite gibt es einen Admin, der alles verwaltet und aufsetzt und das Backend betreut. Auf der anderen Seite haben wir einen Nutzer, der die eigentlichen Fragebögen erstellt und die logische Auswertung dieser macht. Beide erfordern nicht viel technisches Hintergrundwissen, allerdings sollte der spätere Nutzer Aussagelogik verstehen können. 
-
 <a name='Admin'/>
 
 ## Administrator
 
+Wir unterscheiden 2 Rollen in unserem Prozess. Auf der einen Seite gibt es einen Admin, der alles verwaltet und aufsetzt und das Backend betreut. Auf der anderen Seite haben wir einen Nutzer, der die eigentlichen Fragebögen erstellt und die logische Auswertung dieser macht. Beide erfordern nicht viel technisches Hintergrundwissen, allerdings sollte der spätere Nutzer Aussagelogik verstehen können. 
 Der Administrator verwaltet und konfiguriert die Systeme. Neben der Nutzerverwaltung kümmert er sich in erster Linie darum, dass die Fragebögen die der Nutzer erstellt in der Amazon Cloud hinterlegt werden. 
 
 ### Nutzer anlegen im Backend / Passwörter
