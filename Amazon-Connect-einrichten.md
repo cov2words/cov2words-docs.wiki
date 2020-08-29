@@ -1,4 +1,6 @@
-## Amazon connect Instanz einrichten
+Amazon Connect ist ein digitales Callcenter. Es bietet dem Anwender die Möglichkeit verschiedene Gesprächsabläufe vorzudefinieren und automatisiert oder auch mit realen Menschen verschiedene Abläufe durchzuspielen. Wir nutzen Amazon Connect um den Anrufer durch den Fragebogen zu führen und ihm am Ende eine Handlungsempfehlung zu übergeben. Grundkenntnisse in Amazon Connect sind zu empfehlen, das Tool ist jedoch so intuitiv, dass es keine Herausforderung für einen IT-versierten Nutzer sein sollte.
+
+### Instanz einrichten
 
 Um die Amazon Connect Instanz einzurichten, meldet man sich in den amazon web services an. In der Suchleiste sucht man nun nach Connect. Und wählt Amazon Connect einrichten aus. Der nun folgende Leitfaden ist relativ intuitiv. Unten ist beschrieben, welche Auswahl zu treffen sind. 
 
