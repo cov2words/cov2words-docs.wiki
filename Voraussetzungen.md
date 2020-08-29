@@ -17,23 +17,22 @@ Die Voraussetzung zum Betreiben der cov2words-Webapp sind:
 Amazon web services ist ein Dienst der eine IT-Infrastruktur auf Abruf bietet. Wir nutzen diesen Service in erster Linie um mit Hilfe von Connect ein digitales Callcenter zu betrieben. Außerdem nutzen wir verschiedene andere Dienste um Berechnungen durchzuführen und eine Webseite zu betreiben. 
 
 
-#### IAM Rollen
+### IAM Rollen
 
 Innerhalb des aws bekommt ein Nutzer verschiedene Rollen, mit denen er Zugriff auf verschiedene Anwendungen bekommt. Sie werden bei Amazon Permission genannt. Um unser Produkt zu hosten brauchen sie folgende Permission:
 
 - AWSLambdaFullAccess
 - AWSServiceRoleForAmazonConnect
 
-#### Amazon Connect
+### Amazon Connect
 
 Amazon Connect ist ein digitales Callcenter. Es bietet dem Anwender die Möglichkeit verschiedene Gesprächsabläufe vorzudefinieren und automatisiert oder auch mit realen Menschen verschiedene Abläufe durchzuspielen. Wir nutzen Amazon Connect um den Anrufer durch den Fragebogen zu führen und ihm am Ende eine Handlungsempfehlung zu übergeben. Grundkenntnisse in Amazon Connect sind zu empfehlen, das Tool ist jedoch so intuitiv, dass es keine Herausforderung für einen IT-versierten Nutzer sein sollte. 
 
-#### Amazon Lambda 
+### Amazon Lambda 
 
 Amazon Lambda ist ein Dienst der Rechenroutinnen innerhalb der Cloud ausführt. Wir nutzen den Dienst um die Auswertung für den Patienten innerhalb von der Connect Instanz zu berechnen.  
 
-#### Google Firebase
+### Google Firebase
 
 Wir nutzen google Firebase für die Authentifizierung und das Speichern der Fragebögen.
 
-<a name='Connect'/>
