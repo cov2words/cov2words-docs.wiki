@@ -4,9 +4,9 @@ Im folgenden Abschnitt werden die Grundvoraussetzungen geklärt, die zur Bedienu
 
 Die Voraussetzung zum Betreiben der cov2words-Webapp sind: 
 
-**- AWS Cloud Account**
-**- Firebase Account**
-**- User mit Verständnis von Aussagenlogik **
+- **AWS Cloud Account**
+- **Firebase Account**
+- **Nutzer mit Verständnis von Aussagenlogik **
 
 
 
