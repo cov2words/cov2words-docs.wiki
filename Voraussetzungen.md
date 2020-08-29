@@ -1,4 +1,4 @@
-# Der Start
+## Der Start
 
 Im folgenden Abschnitt werden die Grundvoraussetzungen geklärt, die zur Bedienung der Cov2Words Webapp nötig sind. Auch wenn es nach viel aussieht sollte es Ihnen möglich sein, auch ohne große Kenntnisse in den vorgestellten Technologien, eine lauffähige Hotline in 1h-2h zu realisieren. Das haben zu mindest unsere Tests gezeigt. Sollten Sie trotzdem auf irgendwelche Probleme stoßen, die Sie nicht lösen können, zögern Sie nicht und kontaktieren Sie uns im [Slack](https://join.slack.com/t/cov2words/shared_invite/zt-gxpfrfid-pi06UQM~bDh8TzZNzG_vGQ) oder per [Mail](fl@2words.org).  
 
