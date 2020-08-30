@@ -7,25 +7,33 @@ Falls der Nutzer noch keine Konto-Daten hat, kann er sich über die Signup-Optio
 
 ### Nutzer einloggen 
 
-Wenn der Nutzer bereits ein Konto besitzt kann er sich einfach mit seiner Email-Adresse und seinen Kennwort einloggen. 
+Wenn der Nutzer bereits ein Konto besitzt kann er sich einfach mit seiner Email-Adresse und seinen Kennwort einloggen.  
 
 ### Passwort vergessen  / ändern 
 
-Hat der Nutzer sein Kennwot vergessen oder möchte er dieses ändern, so muss er sich vertrauensvoll an den Adminstrator wenden.
+Hat der Nutzer sein Kennwort vergessen oder möchte er dieses ändern, so muss er sich an den Adminstrator wenden. Dieser kann in der Firebase-Nutzer-Verwaltung, das Passwort zurücksetzen. 
 <a name='Fragebogen'/>
  
 ## Fragebogen erstellen
 
-Der Fragebogen stellt den späteren Gesprächsablauf da. Hier erstellt der Nutzer den Leitfaden mit Fragen, die der Anrufer erhält. Dies tut er in dem er in der Kopfzeile "Create New" auswählt und einen geeignete Namen vergibt. 
+Der Fragebogen stellt den späteren Gesprächsablauf da. Hier erstellt der Nutzer den Leitfaden mit Fragen, die der Anrufer erhält. Um den Vorgang zu starten wählt er in der Kopfzeile "Create New" aus und vergibt einen geeignete Namen. 
 
 ### Wilkommensnachricht  ausformulieren
 
 In der Wilkommensnachricht wird definiert, wie der spätere Anrufer in das Gespräche eingeführt wird. Hierzu muss der Nutzer das Feld Welcome Message befüllen mit einem beliebigen Text in deutscher Sprache.
 Dieser Text wird dann später automatisiert dem Hörer vorgelesen. Es ist deshalb wichtig, hier dem Anrufer eine deutliche Erklärung zu lieferen,  was das Ziel der Befragung ist und wie diese durchgeführt wird. 
 
+```
+Hier Beispieltext einfügen
+```
+
 ### Verabschiedenachricht ausformulieren
 
 In der Verabschiedung sollte das grundsätzliche weitere Vorgehen beschrieben werden. Wichtig: die Auswertung der Fragen spielt bei der Verabschiedungsnachricht keine Rolle. Es empfiehlt sich auf jeden Falls zu erklären, wofür das bereitgestellte Wortpaar zu nutzen ist. 
+
+```
+Hier Beispieltext einfügen
+```
 
 ### Frage hinzufügen
 
@@ -34,7 +42,12 @@ Als erste vergibt der Nutzer eine ID, praktisch einen Namen die der Frage zuzuor
 
 ### Fragetext definieren 
 
-Der Questiontext beschreibt, die Frage die dem Anrufer vorgelesen wird. Hier hilft es klar und einfach zu formulieren.
+Der Questiontext beschreibt, die Frage die dem Anrufer vorgelesen wird. Hier hilft es klar und einfach zu formulieren. 
+
+```
+Haben Sie sich während der letzten 2 Wochen in einem Risikogebiet aufgehalten
+```
+
  
 ### Fragetyp vergeben (Text/Zahl)
 
