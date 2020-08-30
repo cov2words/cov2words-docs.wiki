@@ -5,6 +5,8 @@ Der Nutzer hat die Rolle den späteren Gesprächsablauf zu definieren. Hierfür 
 
 Falls der Nutzer noch keine Konto-Daten hat, kann er sich über die Signup-Option ein neues Konto erstellen. Dazu gibt er einfach eine Email an und ein Kennwort, welches mindestens 6 Stellen hat. Eine Verifikation der Emailadresse findet nicht statt. 
 
+![login cov2words](https://i.ibb.co/ZXHnD8z/login.png)
+
 ### Nutzer einloggen 
 
 Wenn der Nutzer bereits ein Konto besitzt kann er sich einfach mit seiner Email-Adresse und seinen Kennwort einloggen.  
