@@ -199,7 +199,20 @@ Eine Bedingung ist wie ein kleines Sub-Statement. Sie kann auch Wahr oder Falsch
 
 ### Bedingung / Statement Löschen
 
-Eine Bedingung sowie auch ein ganzes Statement kann gelöscht werden in dem man auf den Mülleimer klickt. 
+Eine Bedingung sowie auch ein ganzes Statement kann gelöscht werden in dem man auf den Mülleimer klickt.
+
+### Operatoren
+
+Im folgenden Bereich werden sie auf verschiedene Operatoren treffen, diese erklären wir kurz
+
+- **==**  beschreibt das mathematische ist gleich
+- **<=**  beschreibt kleiner gleich 
+- **>=**  beschreibt größer gleich
+- **!=**  beschreibt ungleich
+- **&&**  verkettet mit einem und
+- **||**  verkettet mit einem oder
+
+
 
 ### Wenn/Dann Fall festlegen
 
