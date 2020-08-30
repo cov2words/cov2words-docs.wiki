@@ -23,6 +23,7 @@ Der Fragebogen stellt den späteren Gesprächsablauf da. Hier erstellt der Nutze
 In der Wilkommensnachricht wird definiert, wie der spätere Anrufer in das Gespräche eingeführt wird. Hierzu muss der Nutzer das Feld Welcome Message befüllen mit einem beliebigen Text in deutscher Sprache.
 Dieser Text wird dann später automatisiert dem Hörer vorgelesen. Es ist deshalb wichtig, hier dem Anrufer eine deutliche Erklärung zu lieferen,  was das Ziel der Befragung ist und wie diese durchgeführt wird. 
 
+Beispieltext:
 ```
 Hier Beispieltext einfügen
 ```
@@ -31,6 +32,7 @@ Hier Beispieltext einfügen
 
 In der Verabschiedung sollte das grundsätzliche weitere Vorgehen beschrieben werden. Wichtig: die Auswertung der Fragen spielt bei der Verabschiedungsnachricht keine Rolle. Es empfiehlt sich auf jeden Falls zu erklären, wofür das bereitgestellte Wortpaar zu nutzen ist. 
 
+Beispieltext:
 ```
 Hier Beispieltext einfügen
 ```
@@ -42,10 +44,11 @@ Als erste vergibt der Nutzer eine ID, praktisch einen Namen die der Frage zuzuor
 
 ### Fragetext definieren 
 
-Der Questiontext beschreibt, die Frage die dem Anrufer vorgelesen wird. Hier hilft es klar und einfach zu formulieren. 
+Der Questiontext beschreibt, die Frage die dem Anrufer vorgelesen wird. Hier hilft es klar und einfach zu formulieren.  
 
+Beispiel
 ```
-Haben Sie sich während der letzten 2 Wochen in einem Risikogebiet aufgehalten
+Haben Sie sich während der letzten 2 Wochen in einem Risikogebiet aufgehalten?
 ```
 
  
@@ -55,7 +58,7 @@ Beim Questiontyp vergibt der Nutzer die Art der Antwort. Radio beschreibt eine F
 
 ### Antwortmöglichkeit hinzufügen (bei Radio)
 
-Über das + Feld lassen sich einzelne Antwortmöglichkeiten hinzufügen. Diese werden dem späten Anrufer auch vorgelesen. Die maximale Anzahl von Antwortmöglichkeiten hier ist 9. 
+Wenn Sie eine Radio Frage erstellt haben, können Sie unterhalb des Fragetextes über das + Feld einzelne Antwortmöglichkeiten hinzufügen. Diese werden dem späten Anrufer vorgelesen. Die maximale Anzahl von Antwortmöglichkeiten hier ist 10. 
 
 ### Antwortmöglichkeit löschen
 
@@ -84,7 +87,6 @@ Der Fragebogen wird gespeichert über einen Druck auf die Diskette in der Kopfze
 ### Fragebogen auswählen
 
 Um einen Fragebogen zu wechseln, kann der Nutzer in der Kopfzeile das Drop-Down-Menü "Selecting existing Questionnaire" verwenden
-
 
 ### Fragebogen importieren
  
@@ -128,7 +130,10 @@ Um zu überprüfen, ob man alles logisch ausgefüllt würde, hat man die Möglic
 
 ### Statement Speichern
 
-Um ein Statement zu speichern klickt der Nutzer einfach oben auf die Diskette. 
+Um ein Statement zu speichern klickt der Nutzer einfach oben auf die Diskette. Damit speichert er den aktuellen Stand der  Auswertung und des Fragebogens
 
 
 ### Fragebogen exportieren 
+
+Um den Fragegbogen zu exportieren, klickt der Nutzer auf Export. Er bekommt eine Json Datei, die er anderen zur Verfügung stellen kann, oder für sich selber als Sicherung behalten kann. 
+
