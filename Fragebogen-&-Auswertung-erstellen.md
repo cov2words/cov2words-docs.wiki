@@ -209,7 +209,7 @@ Im folgenden Bereich werden sie auf verschiedene Operatoren treffen, diese erkl�
 - **<=**  beschreibt kleiner gleich 
 - **>=**  beschreibt größer gleich
 - **!=**  beschreibt ungleich
-- **&&**  verkettet mit einem und
+- &&  verkettet mit einem und
 - **||**  verkettet mit einem oder
 
 
