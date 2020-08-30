@@ -20,6 +20,21 @@ Hat der Nutzer sein Kennwort vergessen oder möchte er dieses ändern, so muss e
 
 Der Fragebogen stellt den späteren Gesprächsablauf da. Hier erstellt der Nutzer den Leitfaden mit Fragen, die der Anrufer erhält. Um den Vorgang zu starten wählt er in der Kopfzeile "Create New" aus und vergibt einen geeignete Namen. 
 
+### Statusleiste
+
+![Top Bar Cov2words](https://i.ibb.co/gTGvYyW/Topbar.png) 
+
+Über die Statusleiste können alle wichtigen Funktionen bequem angewählt werden. Hier werden sie kurz im einzelnen schnell zusammengefasst
+- **Save** Speichert den momentan Stand des Fragebogens und der Auswertung
+- **Add Question** fügt eine neue Frage den Fragebogen hinzu
+- **Recom** wechselt zur Auswertung des Fragebogens
+- **DL** lässt einen den Fragebogen herunterladen um ihn zur digitalen Hotline zu übertragen
+- **RWD** löscht die letzte Eingabe
+- **FWD** stellt die gelöschte Eingabe wieder her
+- **Export** lokales speichern
+- **Import** importieren eines anderen Fragebogens
+- **?** Hilfe
+
 ### Wilkommensnachricht  ausformulieren
 
 In der Wilkommensnachricht wird definiert, wie der spätere Anrufer in das Gespräche eingeführt wird. Hierzu muss der Nutzer das Feld Welcome Message befüllen mit einem beliebigen Text in deutscher Sprache.
