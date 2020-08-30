@@ -8,4 +8,4 @@
 * [Fragebogen erstellen](https://github.com/cov2words/cov2words-docs/wiki/Fragebogen-&-Auswertung-erstellen)
 * [Ausblick](https://github.com/cov2words/cov2words-docs/wiki/Blick-in-die-Zukunft)
 * [Danksagung](https://github.com/cov2words/cov2words-docs/wiki/Danksagungen)
-* [Faq](https://github.com/cov2words/cov2words-docs/wiki/FAQ)
+* [FAQ](https://github.com/cov2words/cov2words-docs/wiki/FAQ)
