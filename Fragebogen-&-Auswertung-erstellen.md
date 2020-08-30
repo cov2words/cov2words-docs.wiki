@@ -1,4 +1,4 @@
-Der Nutzer hat die Rolle den späteren Gesprächsablauf zu definieren. Hierfür kann er Fragen  kreieren, Textpassagen hinterlegen und die Auswertungsschablone erstellen. Wie er dies genau macht klärt der folgende Abschnitt. 
+Der Nutzer hat die Rolle den späteren Gesprächsablauf zu definieren. Hierfür kann er Fragen  kreieren, Textpassagen hinterlegen und die Auswertungsschablone erstellen. Wie er dies genau macht klärt der folgende Abschnitt. Eine Testumgebung stellen wir unter https://aaron.d2aa1hxr77ymvn.amplifyapp.com/ zur Verfügung 
 
 
 ### Nutzer Registrieren
