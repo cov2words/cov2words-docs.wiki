@@ -213,14 +213,6 @@ Im folgenden Bereich werden sie auf verschiedene Operatoren treffen, diese erkl√
 - **||**  verkettet mit einem oder
 
 
-|Operatoren       | Beschreibung  |  
-| ------------- |:-------------:||
-| ==   | das mathematische ist gleich |
-|<=  | das mathematische ist gleich |
-| >=   | das mathematische ist gleich |
-| !=   | das mathematische ist gleich |
-| &&   | das mathematische ist gleich |
-| **||**  | das mathematische ist gleich |
 
 ### Wenn/Dann Fall festlegen
 
