@@ -59,6 +59,7 @@ Beim Questiontyp vergibt der Nutzer die Art der Antwort. Radio beschreibt eine F
 ### Antwortmöglichkeit hinzufügen (bei Radio)
 
 Wenn Sie eine Radio Frage erstellt haben, können Sie unterhalb des Fragetextes über das + Feld einzelne Antwortmöglichkeiten hinzufügen. Diese werden dem späten Anrufer vorgelesen. Die maximale Anzahl von Antwortmöglichkeiten hier ist 10. 
+![Fragetext](https://i.ibb.co/cK5pQq4/Frage.png)
 
 ### Antwortmöglichkeit löschen
 
