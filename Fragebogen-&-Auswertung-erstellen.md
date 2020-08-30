@@ -113,6 +113,7 @@ Um einen Fragebogen zu importieren den eine andere Quelle erstellt hat, gehen Si
 eine Json Datein zum Import sieht ungefähr so aus:
 <details>
   <summary>Quelltext</summary>
+
 ```javascript
 {
     "metadata": {
@@ -174,6 +175,7 @@ eine Json Datein zum Import sieht ungefähr so aus:
     ]
 }
 ```
+
 </details>
 <a name='Auswertung'/>
 
