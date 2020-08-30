@@ -1,1 +1,5 @@
-tvbd
+* [Voraussetzungen](https://github.com/cov2words/cov2words-docs/wiki/Voraussetzungen)
+* [Amazon Connect einrichten](https://github.com/cov2words/cov2words-docs/wiki/Amazon-Connect-einrichten)
+* [Amazon Lambda einrichten](https://github.com/cov2words/cov2words-docs/wiki/Amazon-Lambda-einrichten)
+* [Firebase konfigurieren](https://github.com/cov2words/cov2words-docs/wiki/Google-Firebase-einrichten)
+* [Aufspielen der Clinic Webapp](https://github.com/cov2words/cov2words-docs/wiki/Aufspielen-der-Clinic-Webapp)
