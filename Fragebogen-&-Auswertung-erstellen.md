@@ -115,6 +115,8 @@ Um einen Fragebogen zu importieren den eine andere Quelle erstellt hat, gehen Si
 ### Auswertung erstellen 
 
 Die Auswertung bietet die Möglichkeit dem Anrufer bestimmte Sätze mitzuteilen basierend auf seinen Antworten. Um die Auswertung des Fragebogens zu beginnen, klickt der Nutzer auf die Glühbirne und wird um einen Statement-Namen gebeten.  
+
+![Auswertung](https://i.ibb.co/syGgCjj/Condition.png)
   
 ### Statement anlegen
 
