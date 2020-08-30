@@ -110,6 +110,71 @@ Um einen Fragebogen zu wechseln, kann der Nutzer in der Kopfzeile das Drop-Down-
  
 Um einen Fragebogen zu importieren den eine andere Quelle erstellt hat, gehen Sie auf die CovApp und wählen Sie bei den oberen Reitern Import aus. Anschließend wählen Sie die Json zum Import aus. 
 
+eine Json Datein zum Import sieht ungefähr so aus:
+<details>
+  <summary>Quelltext</summary>
+```javascript
+{
+    "metadata": {
+        "name": "okjay",
+        "owner": "foo@bar.de",
+        "uuid": "77926ce0-59eb-495a-9760-4b7b1a916a57",
+        "questions": [
+            "a86a8d3a-568e-4a2e-bc2c-0a95f1054010",
+            "6d237555-5487-4a9b-a7ca-b35ba3fb8c8c"
+        ],
+        "statements": [
+            "14f6989c-b83c-4a8f-8473-b2c1916aacbc"
+        ],
+        "preludeText": "Okay was ist blyat text",
+        "postludeText": "Hallo herzlich wilkommen in der Coronahotline\n",
+        "lambdaEndpoint": ""
+    },
+    "questions": [
+        {
+            "id": "Frage",
+            "text": "Wie geht es dir? ",
+            "inputType": "radio",
+            "uuid": "a86a8d3a-568e-4a2e-bc2c-0a95f1054010",
+            "options": [
+                "Gut",
+                "nicht so gut"
+            ]
+        },
+        {
+            "id": "Frage 2",
+            "text": "Wie alt bist du",
+            "inputType": "date",
+            "uuid": "6d237555-5487-4a9b-a7ca-b35ba3fb8c8c"
+        }
+    ],
+    "statements": [
+        {
+            "uuid": "14f6989c-b83c-4a8f-8473-b2c1916aacbc",
+            "conditions": [
+                "d7e67a4a-ca58-4ff8-981a-9a3cabdec959"
+            ],
+            "trueText": "Das freut mich",
+            "falseText": ":("
+        }
+    ],
+    "conditions": [
+        {
+            "selected": [
+                "a86a8d3a-568e-4a2e-bc2c-0a95f1054010"
+            ],
+            "uuid": "d7e67a4a-ca58-4ff8-981a-9a3cabdec959",
+            "value": {
+                "val": "0",
+                "display": "Gut",
+                "offset": 1
+            },
+            "operand": "=="
+        }
+    ]
+}
+```
+</details>
 <a name='Auswertung'/>
 
 ### Auswertung erstellen 
