@@ -1,4 +1,12 @@
-Im folgenden Abschnitt werden die Grundvoraussetzungen geklärt, die zur Bedienung der Cov2Words Webapp nötig sind. Auch wenn es nach viel aussieht sollte es Ihnen möglich sein, auch ohne große Kenntnisse in den vorgestellten Technologien, eine lauffähige Hotline in 1h-2h zu realisieren. Das haben zu mindest unsere Tests gezeigt. Sollten Sie trotzdem auf irgendwelche Probleme stoßen, die Sie nicht lösen können, zögern Sie nicht und kontaktieren Sie uns im [Slack](https://join.slack.com/t/cov2words/shared_invite/zt-gxpfrfid-pi06UQM~bDh8TzZNzG_vGQ) oder per [Mail](fl@2words.org). 
+## Übersicht
+1. <a href="#Voraussetzungen">Vorausetzungen</a>
+1. [Amazon Connect einrichten](https://github.com/cov2words/cov2words-docs/wiki/Amazon-Connect-einrichten)
+1. [Amazon Lambda einrichten](https://github.com/cov2words/cov2words-docs/wiki/Amazon-Lambda-einrichten)
+1. [Firebase konfigurieren](https://github.com/cov2words/cov2words-docs/wiki/Google-Firebase-einrichten)
+1. [Aufspielen der Clinic Webapp](https://github.com/cov2words/cov2words-docs/wiki/Aufspielen-der-Clinic-Webapp)
+
+<a id="Voraussetzungen"/>
+Im folgenden Abschnitt werden die Grundvoraussetzungen geklärt, die zur Bedienung der Cov2Words Webapp nötig sind. Auch wenn es nach viel aussieht sollte es Ihnen möglich sein, auch ohne große Kenntnisse in den vorgestellten Technologien, eine lauffähige Hotline in 1h-2h zu realisieren. Das haben zu mindest unsere Tests gezeigt. Sollten Sie trotzdem auf irgendwelche Probleme stoßen, die Sie nicht lösen können, zögern Sie nicht und kontaktieren Sie uns im [Slack](https://join.slack.com/t/cov2words/shared_invite/zt-gxpfrfid-pi06UQM~bDh8TzZNzG_vGQ) oder per [Mail](mail@cov2words.com). 
 
 
 Die Voraussetzung zum Betreiben der cov2words-Webapp sind: 
@@ -33,10 +41,7 @@ Wir nutzen google Firebase für die Authentifizierung und das Speichern der Frag
 
 
 
-* [Amazon Connect einrichten](https://github.com/cov2words/cov2words-docs/wiki/Amazon-Connect-einrichten)
-* [Amazon Lambda einrichten](https://github.com/cov2words/cov2words-docs/wiki/Amazon-Lambda-einrichten)
-* [Firebase konfigurieren](https://github.com/cov2words/cov2words-docs/wiki/Google-Firebase-einrichten)
-* [Aufspielen der Clinic Webapp](https://github.com/cov2words/cov2words-docs/wiki/Aufspielen-der-Clinic-Webapp)
+
 
 
 
