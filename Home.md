@@ -8,15 +8,9 @@ Neben einer kompetenten Handlungsempfehlungen und Informationen zum weiteren Vor
 Es liegt somit im Ermessen des Anrufers, ob er seine Antworten durch Weitergabe der Wörter an Dritte weitergibt. Kliniken und Praxen nutzen bereits den QR-Code als Schnittstelle für ihre existierenden Krankenhausinformationssysteme. Wir wandeln das Wortpaar ebenfalls in einen standardisierten QR-Code um und stützen somit den bereits existierenden Prozess.
 
 ## Tabelle
-1. <a href="https://github.com/cov2words/cov2words-docs/wiki/Voraussetzungen">Vorausetzungen</a>
-1. <a href="https://github.com/cov2words/cov2words-docs/wiki/Amazon-Connect-einrichten">Amazon Connect einrichten</a>
-1. <a href="https://github.com/cov2words/cov2words-docs/wiki/Amazon-Lambda-einrichten">Amazon Lambda einrichten</a>
-1. <a href="https://github.com/cov2words/cov2words-docs/wiki/Google-Firebase-einrichten">google Firebase konfigurieren</a>
-1. <a href="https://github.com/cov2words/cov2words-docs/wiki/Aufspielen-der-Clinic-Webapp">Aufspielen Clinic Webapp</a>
+1. [Erste Schritte](https://github.com/cov2words/cov2words-docs/wiki/Erste-Schritte)
 1. <a href="https://github.com/cov2words/cov2words-docs/wiki/Adminstratoraufgaben">Administrator</a>
 1. <a href="https://github.com/cov2words/cov2words-docs/wiki/Fragebogen-&-Auswertung-erstellenn">Fragebogen erstellen</a>
 1. <a href="https://github.com/cov2words/cov2words-docs/wiki/Blick-in-die-Zukunft">Ausblick</a>
 1. <a href="https://github.com/cov2words/cov2words-docs/wiki/Danksagungen">Danksagung</a>
 1. <a href="https://github.com/cov2words/cov2words-docs/wiki/FAQ">FAQ</a>
-
-
