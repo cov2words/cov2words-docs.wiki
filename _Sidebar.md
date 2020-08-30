@@ -1,9 +1,5 @@
 * [Inhaltsverzeichnis](https://github.com/cov2words/cov2words-docs/wiki)
-* [Voraussetzungen](https://github.com/cov2words/cov2words-docs/wiki/Voraussetzungen)
-* [Amazon Connect einrichten](https://github.com/cov2words/cov2words-docs/wiki/Amazon-Connect-einrichten)
-* [Amazon Lambda einrichten](https://github.com/cov2words/cov2words-docs/wiki/Amazon-Lambda-einrichten)
-* [Firebase konfigurieren](https://github.com/cov2words/cov2words-docs/wiki/Google-Firebase-einrichten)
-* [Aufspielen der Clinic Webapp](https://github.com/cov2words/cov2words-docs/wiki/Aufspielen-der-Clinic-Webapp)
+* [Erste Schritte](https://github.com/cov2words/cov2words-docs/wiki/Erste-Schritte
 * [Administratoraufgaben](https://github.com/cov2words/cov2words-docs/wiki/Adminstratoraufgaben)
 * [Fragebogen erstellen](https://github.com/cov2words/cov2words-docs/wiki/Fragebogen-&-Auswertung-erstellen)
 * [Ausblick](https://github.com/cov2words/cov2words-docs/wiki/Blick-in-die-Zukunft)
